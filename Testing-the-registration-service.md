@@ -31,7 +31,7 @@ su - ${USER}
 git clone https://github.com/FarmRadioHangar/uliza-core-apis
 ```
 
-Make a note of the install location. In the remainder of this page, we will refer to this as the *project base directory*. E.g., if you ran `git clone` in `/home/laserpants/`, this directory is going to be `/home/laserpants/uliza-core-apis`.
+Make a note of the install location. In the remainder of this page, we will refer to this as the *project base directory*. E.g., if you ran `git clone` in `/home/laserpants/`, the base directory is going to be `/home/laserpants/uliza-core-apis`.
 
 ### Building test images
 
