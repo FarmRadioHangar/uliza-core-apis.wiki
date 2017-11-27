@@ -55,6 +55,22 @@ To create the Docker containers, either
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
+Review the output of this command:
+
+```bash
+docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}"
+```
+
+It should be a list of four running containers. 
+
+```
+IMAGE                            NAMES                   PORTS
+farmradio/registration_service   ulizatests_middleware   0.0.0.0:32771->3034/tcp
+farmradio/uliza_api              ulizatests_api          0.0.0.0:32770->8000/tcp
+farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
+mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
+```
+
 ### Running the automated tests
 
 ### Live tests
