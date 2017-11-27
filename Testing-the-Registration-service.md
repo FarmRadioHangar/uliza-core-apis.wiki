@@ -38,11 +38,11 @@ Make a note of the install location. In the remainder of this page, we will refe
 
 From the project base directory, run the following commands 
 
-> Building the images will take some time. Please be patient. :coffee: 
-
 ```
 docker build services/registration-middleware -t farmradio/registration_service
 ```
+
+> Building the images will take some time. Please be patient. :coffee: 
 
 ### Setting up Dockerized test environment
 
