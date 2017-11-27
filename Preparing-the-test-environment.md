@@ -10,7 +10,7 @@ docker rm --force $(docker ps -aq --filter "name=ulizatests_*") 2> /dev/null
 
 #### Create a database container
 
-This command will run the `mysql:5.7` image to create a fresh MySQL installation for the Uliza API, and set up a database named `uliza_core`. The `-p "0:3306"` flag will map the container port to the first available port on the host system. 
+This command runs the `mysql:5.7` image to create a fresh MySQL installation for the Uliza API, and set up a database named `uliza_core`. The `-p "0:3306"` flag will map the container port to the first available port on the host system. 
 
 > If the `mysql` image doesn't exist locally, the Docker client will automatically fetch the image from Docker Hub.
 
