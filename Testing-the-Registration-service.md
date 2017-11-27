@@ -13,7 +13,7 @@ sudo apt-get install curl git mysql-client
 
 #### Docker
 
-Install [Docker](https://www.docker.com/community-edition). Instructions for Ubuntu 16.04 can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04). Verify that the `docker` daemon is running. As described by the article, add your username to the `docker` group to enable the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page.
+Install [Docker](https://www.docker.com/community-edition). Instructions for Ubuntu 16.04 can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04). Verify that the `docker` daemon is running. As described by the article, add your username to the `docker` group to allow the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page.
 
 #### Clone this repository
 
