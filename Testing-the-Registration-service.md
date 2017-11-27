@@ -21,6 +21,10 @@ ps aux | grep docker | grep -v grep
 
 #### Clone the repository
 
+```bash
+git clone https://github.com/FarmRadioHangar/uliza-core-apis
+```
+
 ### Acquiring test images
 
 ### Setting up test environment
