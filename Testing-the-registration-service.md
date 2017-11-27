@@ -55,7 +55,7 @@ cd {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
-Review the output of this command:
+Next review the output of this command:
 
 ```bash
 docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}"
