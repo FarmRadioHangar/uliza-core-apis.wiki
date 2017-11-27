@@ -18,7 +18,9 @@ docker run \
 
 #### Wait for database server to accept connections
 
-> You need to have the `mysqladmin` client installed for this step. 
+> You need to have the `mysqladmin` client installed for this step. On Ubuntu, it is part of the `mysql-client` package. A full MySQL server installation is not required.
+
+This command will wait for the database server to become available to accept connections.
 
 ```bash
 until mysqladmin ping \
