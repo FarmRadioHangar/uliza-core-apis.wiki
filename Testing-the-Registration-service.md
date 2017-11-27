@@ -6,7 +6,9 @@
 
 ### Setting up test environment
 
-https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh
+```bash
+source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
+```
 
 ### Running the automated tests
 
