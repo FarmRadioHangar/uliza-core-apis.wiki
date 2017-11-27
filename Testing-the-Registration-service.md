@@ -2,6 +2,11 @@
 
 ### Prerequisites
 
+```
+sudo apt-get update
+sudo apt-get install curl mysql-client
+```
+
 #### Docker
 
 Install [Docker](https://www.docker.com/community-edition) and verify that the `docker` daemon is running.
