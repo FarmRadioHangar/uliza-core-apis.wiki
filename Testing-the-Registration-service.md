@@ -4,7 +4,14 @@
 
 #### Docker
 
+### Acquiring test images
+
 ### Setting up test environment
+
+To create the containers, either 
+
+* follow the steps outlined in [Preparing the test environment](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Preparing-the-test-environment),
+* or simply run the below command:
 
 ```bash
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
