@@ -38,6 +38,7 @@ From the project base directory, run the following commands
 
 ```
 docker build services/registration-middleware -t farmradio/registration_service
+docker build services/tests/voto-mock-api -t farmradio/voto_mock_api
 ```
 
 > Building the images will take some time. :coffee: Please be patient. 
