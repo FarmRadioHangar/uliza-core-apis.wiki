@@ -81,6 +81,8 @@ docker exec -it ulizatests_api ./django.sh migrate
 docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}"
 ```
 
+The output of this command should be a list of four running containers. 
+
 ```
 IMAGE                            NAMES                   PORTS
 farmradio/registration_service   ulizatests_middleware   0.0.0.0:32771->3034/tcp
