@@ -18,7 +18,9 @@ sudo systemctl status docker
 ```
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docker_running.png)
 
-:warning: **Note:** As described in the Digital Ocean article, add your username to the `docker` group to allow the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page.
+#### :warning: Note: ####
+
+As described in the Digital Ocean article, add your username to the `docker` group to allow the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page.
 
 ```bash
 sudo usermod -aG docker ${USER}
