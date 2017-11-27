@@ -53,6 +53,8 @@ docker run \
 
 #### Create Uliza API container
 
+Next, we create the Uliza API server and link this container to the `ulizatests_db` container we created earlier.
+
 ```bash
 docker run \
   -d \
@@ -70,6 +72,8 @@ docker run \
 ```
 
 #### Create the registration service container
+
+The last container is the registration service itself. It talks to the Uliza API and the mock VOTO service.
 
 ```bash
 docker run \
