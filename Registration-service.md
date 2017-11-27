@@ -20,4 +20,4 @@ docker run \
   mysql:5.7
 ```
 
-#### 
+### Running the tests
