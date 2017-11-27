@@ -32,6 +32,8 @@ su - ${USER}
 git clone https://github.com/FarmRadioHangar/uliza-core-apis
 ```
 
+Make a note of the install location. In the remainder of this page, we will refer to this as {INSTALL_DIRECTORY}.
+
 ### Building test images
 
 ### Setting up test environment
