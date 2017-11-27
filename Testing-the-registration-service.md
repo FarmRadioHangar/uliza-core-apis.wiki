@@ -88,9 +88,7 @@ http://0.0.0.0:xxxxx/api/v1/participants
 
 Open this url in a web browser.
 
-<kbd>
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/browseable_api.png)
-</kbd>
 
 ### Running the automated tests
 
