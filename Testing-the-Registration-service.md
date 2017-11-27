@@ -36,7 +36,7 @@ Make a note of the install location. In the remainder of this page, we will refe
 
 ### Building test images
 
-### Setting up test environment
+### Setting up Dockerized test environment
 
 To create the Docker containers, either 
 
