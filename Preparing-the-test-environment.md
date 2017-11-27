@@ -1,3 +1,9 @@
+#### Discard left over containers from previous tests
+
+```bash
+docker rm --force $(docker ps -aq --filter "name=ulizatests_*") 2> /dev/null
+```
+
 #### Create database container
 
 ```bash
@@ -13,14 +19,13 @@ docker run \
 #### Wait for database server to accept connections
 
 ```bash
-until mysqladmin ping \
+TESTDB_PORT=$(docker ps \
+  --format "{{.Ports}}" \
+  --filter "name=ulizatests_db" | sed -n 's/[^:]*:\([0-9]*\).*/\1/p')
+until docker exec -it ulizatests_db mysqladmin ping \
   -uroot \
   -proot \
-  -h0.0.0.0 \
-  -P$(docker ps \
-        --format "{{.Ports}}" \
-        --filter "name=ulizatests_db" | sed -n 's/[^:]*:\([0-9]*\).*/\1/p') \
-        2> /dev/null ; do echo -n "." ; sleep 3 ; done
+  -P$TESTDB_PORT 2> /dev/null ; do echo -n "." ; sleep 3 ; done
 ```
 
 #### Create a mock VOTO API container
