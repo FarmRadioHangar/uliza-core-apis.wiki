@@ -10,6 +10,8 @@ docker rm --force $(docker ps -aq --filter "name=ulizatests_*") 2> /dev/null
 
 #### Create database container
 
+The database container is used to create a fresh MySQL installation for the Uliza API. The `-p "0:3306"` flag will map the container port to the first available port on the host system. 
+
 ```bash
 docker run \
   -d \
