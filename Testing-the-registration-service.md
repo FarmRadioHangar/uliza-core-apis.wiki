@@ -61,7 +61,7 @@ Confirm overwriting the `.env` file with the new port assignments.
 Next review the output of this command:
 
 ```bash
-docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}"
+docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}" --filter="name=ulizatests_*"
 ```
 
 It should be a list of four running containers. 
