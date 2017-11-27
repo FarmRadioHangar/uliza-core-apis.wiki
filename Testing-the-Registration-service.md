@@ -8,4 +8,6 @@
 
 https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh
 
-### Running the tests
+### Running the automated tests
+
+### Live tests
