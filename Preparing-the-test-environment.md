@@ -18,6 +18,8 @@ docker run \
 
 #### Wait for database server to accept connections
 
+> You need to have the `mysqladmin` client installed for this step. 
+
 ```bash
 until mysqladmin ping \
   -uroot \
