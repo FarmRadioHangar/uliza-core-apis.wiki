@@ -2,7 +2,7 @@
 
 ### Prerequisites
 
-We'll need [curl](https://curl.haxx.se/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. **Note:** A full MySQL server installation is not required.
+We'll need [curl](https://curl.haxx.se/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. 
 
 On Ubuntu and other Debian-like systems:
 
@@ -10,6 +10,8 @@ On Ubuntu and other Debian-like systems:
 sudo apt-get update
 sudo apt-get install curl mysql-client
 ```
+
+**Note:** A full MySQL server installation is not required.
 
 #### Docker
 
