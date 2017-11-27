@@ -13,7 +13,6 @@ docker run \
 #### Wait for database server to accept connections
 
 ```bash
-echo "Waiting for mysql to accept connections"
 until mysqladmin ping \
   -uroot \
   -proot \
