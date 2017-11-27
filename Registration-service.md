@@ -6,7 +6,7 @@
 
 #### Create database container
 
-```
+```bash
 docker run \
   -d \
   -e "MYSQL_DATABASE=uliza_core" \
