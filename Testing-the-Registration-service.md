@@ -2,13 +2,13 @@
 
 ### Prerequisites
 
-We'll need [curl](https://curl.haxx.se/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. **Note:** A full MySQL server installation is *not* required.
+We'll need (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. **Note:** A full MySQL server installation is *not* required.
 
 On Ubuntu and other Debian-like systems:
 
 ```
 sudo apt-get update
-sudo apt-get install curl mysql-client
+sudo apt-get install curl git mysql-client
 ```
 
 #### Docker
@@ -19,7 +19,7 @@ Install [Docker](https://www.docker.com/community-edition) and verify that the `
 ps aux | grep docker | grep -v grep
 ```
 
-#### Clone the repository
+#### Clone this repository
 
 ```bash
 git clone https://github.com/FarmRadioHangar/uliza-core-apis
