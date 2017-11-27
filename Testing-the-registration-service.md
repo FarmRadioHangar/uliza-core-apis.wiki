@@ -71,6 +71,22 @@ farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
 mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
 ```
 
+The following link will generate the url of the API endpoint for the Uliza Participants resource.
+
+```bash
+echo -e "http://$(docker ps \
+  --filter "name=ulizatests_api" \
+  --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/participants"
+```
+
+It should like something like the following (where `xxxxx` is the port assigned to the Uliza API service).
+
+```
+http://0.0.0.0:xxxxx/api/v1/participants
+```
+
+Open this url in a web browser.
+
 ### Running the automated tests
 
 ### Live tests
