@@ -73,7 +73,7 @@ docker run \
 
 #### Create the registration service container
 
-The last container is the registration service itself. It talks to the Uliza API and the mock VOTO service.
+The last container is the registration service itself. It talks to the Uliza API, as  well as the mock VOTO service API.
 
 ```bash
 docker run \
