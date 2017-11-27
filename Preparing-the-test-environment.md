@@ -89,5 +89,9 @@ farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
 mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
 ```
 
+#### API url
 
+```
+echo -e "http://$(docker ps --filter "name=ulizatests_api" --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1"
+```
 
