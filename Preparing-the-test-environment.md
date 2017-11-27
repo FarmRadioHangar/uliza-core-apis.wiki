@@ -1,3 +1,5 @@
+This page explains the individual commands in the [containers.sh] (https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh) script.
+
 #### Discard left over containers from previous tests
 
 ```bash
