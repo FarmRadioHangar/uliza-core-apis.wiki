@@ -4,7 +4,7 @@
 
 #### Docker
 
-[Install Docker](https://www.docker.com/community-edition) and verify that the `docker` daemon is running.
+Install [Docker](https://www.docker.com/community-edition) and verify that the `docker` daemon is running.
 
 ### Acquiring test images
 
