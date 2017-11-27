@@ -6,6 +6,10 @@
 
 Install [Docker](https://www.docker.com/community-edition) and verify that the `docker` daemon is running.
 
+```bash
+ps aux | grep docker | grep -v grep
+```
+
 ### Acquiring test images
 
 ### Setting up test environment
