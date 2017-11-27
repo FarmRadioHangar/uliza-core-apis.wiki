@@ -51,7 +51,7 @@ docker run \
   farmradio/uliza_api
 ```
 
-#### Registration service container
+#### Create the registration service container
 
 ```bash
 docker run \
