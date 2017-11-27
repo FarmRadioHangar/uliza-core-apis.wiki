@@ -21,7 +21,7 @@ Install [Docker](https://www.docker.com/community-edition). Instructions for Ubu
 git clone https://github.com/FarmRadioHangar/uliza-core-apis
 ```
 
-### Acquiring test images
+### Building test images
 
 ### Setting up test environment
 
