@@ -1,6 +1,6 @@
 This page explains the individual commands in the [containers.sh](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh) script.
 
-#### Discard left over containers from previous tests
+#### Discard containers left over from previous tests
 
 To avoid "name already in use" errors in subsequent commands; we first stop and remove any containers with names that begin with `ulizatests_`.
 
