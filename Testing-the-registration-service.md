@@ -94,4 +94,16 @@ Open this url in a web browser. This should give you the browsable API user inte
 
 ### Running the automated tests
 
+From within the same directory ({PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/), run
+
+```bash
+npm install
+```
+
+to install the NPM package dependencies listed in `package.json`. Then, to run the tests, enter
+
+```bash
+npm test
+```
+
 ### Live tests
