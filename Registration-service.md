@@ -4,6 +4,8 @@
 
 ### Preparing the test environment
 
+https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh
+
 #### Create database container
 
 ```bash
@@ -16,3 +18,4 @@ docker run \
   mysql:5.7
 ```
 
+#### 
