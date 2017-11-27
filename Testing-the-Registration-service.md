@@ -8,7 +8,7 @@
 
 ### Setting up test environment
 
-To create the containers, either 
+To create the Docker containers, either 
 
 * follow the steps outlined in [Preparing the test environment](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Preparing-the-test-environment),
 * or simply run the below command:
