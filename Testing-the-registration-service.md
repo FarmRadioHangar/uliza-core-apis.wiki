@@ -44,7 +44,7 @@ docker build services/tests/voto-mock-api -t farmradio/voto_mock_api
 
 > Building the images will take some time. :coffee: Please be patient. 
 
-### Setting up Dockerized test environment
+### Setting up test environment
 
 To create the Docker containers, either 
 
@@ -72,7 +72,7 @@ farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
 mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
 ```
 
-The following link will generate the url of the API endpoint for the Uliza Participants resource.
+The following link will generate an url pointing to the API endpoint for the Uliza Participants resource.
 
 ```bash
 echo -e "http://$(docker ps \
@@ -80,13 +80,13 @@ echo -e "http://$(docker ps \
   --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/participants"
 ```
 
-It should like something like the following (where `xxxxx` is the port assigned to the Uliza API service).
+It should like something like the following (where `xxxxx` is the port assigned by the host system to the Uliza API service).
 
 ```
 http://0.0.0.0:xxxxx/api/v1/participants
 ```
 
-Open this url in a web browser.
+Open this url in a web browser. This should give you the browsable API user interface:
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/browseable_api.png)
 
