@@ -51,6 +51,7 @@ To create the Docker containers, either
 * or, after verifying [the script's contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh), simply run the below command:
 
 ```bash
+cd {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
