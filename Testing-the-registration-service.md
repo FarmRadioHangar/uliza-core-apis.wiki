@@ -56,7 +56,7 @@ cd {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
-Confirm overwriting the `.env` file with the new port assignments.
+When prompted, confirm overwriting the `.env` file with the new port assignments.
 
 Next review the output of this command:
 
