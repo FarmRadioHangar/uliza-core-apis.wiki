@@ -49,7 +49,7 @@ docker build services/registration-middleware -t farmradio/registration_service
 To create the Docker containers, either 
 
 * follow the steps outlined in [Preparing the test environment](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Preparing-the-test-environment),
-* or simply run the below command:
+* or, after verifying [its contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh), simply run the below command:
 
 ```bash
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
