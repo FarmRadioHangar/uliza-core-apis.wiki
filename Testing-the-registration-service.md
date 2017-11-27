@@ -80,7 +80,7 @@ echo -e "http://$(docker ps \
   --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/participants"
 ```
 
-It should like something like the following (where `xxxxx` is the port assigned by the host system to the Uliza API service).
+It should look something like the following (where `xxxxx` is the port assigned by the host system to the Uliza API service).
 
 ```
 http://0.0.0.0:xxxxx/api/v1/participants
