@@ -92,7 +92,7 @@ Open this url in a web browser. This should give you the browsable API user inte
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/browsable_api.png)
 
-### Running the automated tests
+### :running_man: Running the automated tests
 
 From within the same directory ({PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/), run
 
