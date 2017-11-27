@@ -19,6 +19,8 @@ Install [Docker](https://www.docker.com/community-edition) and verify that the `
 ps aux | grep docker | grep -v grep
 ```
 
+#### Clone the repository
+
 ### Acquiring test images
 
 ### Setting up test environment
