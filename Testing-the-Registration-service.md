@@ -19,7 +19,7 @@ Install [Docker](https://www.docker.com/community-edition). Instructions for Ubu
 sudo systemctl status docker
 ```
 
-:warning: **Note:** As described by the article, add your username to the `docker` group to allow the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page. :warning:
+:warning: **Note:** As described by the article, add your username to the `docker` group to allow the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page.
 
 ```bash
 sudo usermod -aG docker ${USER}
