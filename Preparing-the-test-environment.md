@@ -78,15 +78,15 @@ docker exec -it ulizatests_api ./django.sh migrate
 
 #### List running containers
 ```bash
-docker ps --format="table {{.ID}}\t{{.Image}}\t{{.Names}}\t{{.Ports}}"
+docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}"
 ```
 
 ```
-CONTAINER ID        IMAGE                            NAMES                   PORTS
-9ba8077a2aae        farmradio/registration_service   ulizatests_middleware   0.0.0.0:32771->3034/tcp
-1b9f5e5200ff        farmradio/uliza_api              ulizatests_api          0.0.0.0:32770->8000/tcp
-ea2270342b07        farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
-85f44936e50c        mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
+IMAGE                            NAMES                   PORTS
+farmradio/registration_service   ulizatests_middleware   0.0.0.0:32771->3034/tcp
+farmradio/uliza_api              ulizatests_api          0.0.0.0:32770->8000/tcp
+farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
+mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
 ```
 
 
