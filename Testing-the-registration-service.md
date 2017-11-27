@@ -88,7 +88,7 @@ http://0.0.0.0:xxxxx/api/v1/participants
 
 Open this url in a web browser. This should give you the browsable API user interface:
 
-![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/browseable_api.png)
+![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/browsable_api.png)
 
 ### Running the automated tests
 
