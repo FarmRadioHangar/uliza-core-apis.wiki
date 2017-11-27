@@ -1,5 +1,3 @@
-## Test framework
-
 ### Prerequisites
 
 We'll need (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. **Note:** A full MySQL server installation is *not* required.
