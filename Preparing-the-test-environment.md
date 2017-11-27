@@ -117,3 +117,8 @@ echo -e "http://$(docker ps \
   --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1"
 ```
 
+This command should output an url of the following format.
+
+```
+http://0.0.0.0:xxxxx/api/v1
+```
