@@ -2,6 +2,8 @@
 
 ### Prerequisites
 
+We'll need [`curl`](https://curl.haxx.se/) and the [`mysqladmin`](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. **Note:** A full MySQL server installation is not required.
+
 ```
 sudo apt-get update
 sudo apt-get install curl mysql-client
