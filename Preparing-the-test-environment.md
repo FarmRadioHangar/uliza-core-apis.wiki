@@ -19,13 +19,14 @@ docker run \
 #### Wait for database server to accept connections
 
 ```bash
-TESTDB_PORT=$(docker ps \
-  --format "{{.Ports}}" \
-  --filter "name=ulizatests_db" | sed -n 's/[^:]*:\([0-9]*\).*/\1/p')
-until docker exec -it ulizatests_db mysqladmin ping \
+until mysqladmin ping \
   -uroot \
   -proot \
-  -P$TESTDB_PORT 2> /dev/null ; do echo -n "." ; sleep 3 ; done
+  -h0.0.0.0 \
+  -P$(docker ps \
+        --format "{{.Ports}}" \
+        --filter "name=ulizatests_db" | sed -n 's/[^:]*:\([0-9]*\).*/\1/p') \
+        2> /dev/null ; do echo -n "." ; sleep 3 ; done
 ```
 
 #### Create a mock VOTO API container
