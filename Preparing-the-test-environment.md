@@ -23,7 +23,7 @@ until mysqladmin ping \
         2> /dev/null ; do echo -n "." ; sleep 3 ; done
 ```
 
-#### Mock VOTO API container
+#### Create a mock VOTO API container
 
 ```bash
 docker run \
