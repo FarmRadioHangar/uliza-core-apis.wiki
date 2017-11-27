@@ -42,7 +42,7 @@ From the project base directory, run the following commands
 docker build services/registration-middleware -t farmradio/registration_service
 ```
 
-> Building the images will take some time. Please be patient. :coffee: 
+> Building the images will take some time. :coffee: Please be patient. 
 
 ### Setting up Dockerized test environment
 
