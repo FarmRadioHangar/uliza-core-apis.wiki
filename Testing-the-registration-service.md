@@ -5,7 +5,7 @@ This document describes the steps involved to set up a Docker-based test environ
 
 ### Prerequisites
 
-We'll need Docker, and (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. A full MySQL server installation is *not* required.
+We'll need Docker, and (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. A full MySQL server installation is *not* required. **A reliable and reasonably fast Internet connection is necessary for building the Docker images.**
 
 On Ubuntu and other Debian-like systems:
 
@@ -23,7 +23,7 @@ sudo systemctl status docker
 ```
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docker_running.png)
 
-:warning: **Note:** As described in the Digital Ocean article, add your username to the `docker` group to allow the command to be invoked without having to use `sudo`. This is assumed by the instructions on this page.
+:warning: **Note:** As described in the Digital Ocean article, make sure to add your username to the `docker` group, allowing for the command to be invoked without having to use `sudo`. This is assumed in the instructions given below.
 
 ```bash
 sudo usermod -aG docker ${USER}
@@ -36,30 +36,44 @@ su - ${USER}
 git clone https://github.com/FarmRadioHangar/uliza-core-apis
 ```
 
-Make a note of the install location. In the remainder of this page, we will refer to this as the *project base directory*. E.g., if you ran `git clone` in `/home/laserpants/`, the base directory is going to be `/home/laserpants/uliza-core-apis`.
+Make a note of the location of the cloned repo. In the remainder of this page, we will refer to this as the *project base directory*. E.g., if you ran `git clone` in `/home/laserpants/`, the base directory is going to be `/home/laserpants/uliza-core-apis`.
 
-### :wrench: Building test images
+### :wrench: Building the test images
 
-From the project base directory, run the following commands 
+In addition to the MySQL database, which is readily available from Docker Hub, three images are required:
+
+1. The registration middleware;
+2. A mock VOTO API (used in the automated tests); and
+3. The Uliza API
+
+To build these, from the project base directory, run the following commands:
+
+**Note:** A great deal of network traffic is involved in this step. 
 
 ```
 docker build services/registration-middleware -t farmradio/registration_service
 docker build services/tests/voto-mock-api -t farmradio/voto_mock_api
+docker build ..?..
 ```
 
 > Building the images will take some time. :coffee: Please be patient. 
 
-### Setting up test environment
+### Running the test environment
 
-To create the Docker containers, either 
+Now that we have the necessary images, make sure you are in `services/tests/registration-middleware/`, relative to the project base directory.
+
+> Replace {PROJECT_BASE_DIRECTORY} with the location to which you cloned the repository. 
+
+```bash
+cd {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/
+```
+
+Then, to create the Docker containers, either 
 
 * follow the steps outlined in [Preparing the test environment](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Preparing-the-test-environment),
 * or, after verifying [the script's contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh), simply run the below command:
 
-> Don't forget to replace {PROJECT_BASE_DIRECTORY} with the location to which you cloned the repository. 
-
 ```bash
-cd {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
@@ -116,3 +130,5 @@ npm test
 ```
 
 ### :telephone_receiver: Interactive tests
+
+@TODO
