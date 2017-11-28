@@ -136,6 +136,8 @@ npm test
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/mocha.png)
 
+No actual calls are scheduled during these tests. Once verified that the automated tests pass without errors, we can proceed to test the system using real calls by pointing the registration service to the VOTO API.
+
 ### :telephone_receiver: Interactive tests
 
 @TODO
