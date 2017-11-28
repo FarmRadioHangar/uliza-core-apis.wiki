@@ -126,7 +126,7 @@ From within the same directory ({PROJECT_BASE_DIRECTORY}/services/tests/registra
 npm install
 ```
 
-to install the NPM package dependencies listed in `package.json`. Then, to run the tests, enter
+to install the npm package dependencies listed in `package.json`. Then, to run the tests, enter
 
 ```bash
 npm test
