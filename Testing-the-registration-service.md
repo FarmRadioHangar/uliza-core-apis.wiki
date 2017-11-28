@@ -134,6 +134,8 @@ to install the npm package dependencies listed in `package.json`. Then, to run t
 npm test
 ```
 
+![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/mocha.png)
+
 ### :telephone_receiver: Interactive tests
 
 @TODO
