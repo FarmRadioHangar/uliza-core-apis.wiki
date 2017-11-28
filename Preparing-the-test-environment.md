@@ -117,7 +117,7 @@ mysql:5.7                        ulizatestsdb           0.0.0.0:32768->3306/tcp
 
 #### API url
 
-This url can be used to interact with the Uliza API, either using a command-line tool such as curl, or using the browsable API.
+> This url can be used to interact with the Uliza API, either using a command-line tool such as curl, or using the browsable API.
 
 ```
 echo -e "http://$(docker ps \
