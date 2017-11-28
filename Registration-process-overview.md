@@ -7,3 +7,5 @@
 #### Registration Middleware
 
 ### Process
+
+#### Poll participation
