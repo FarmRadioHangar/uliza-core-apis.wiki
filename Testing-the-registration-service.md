@@ -10,7 +10,6 @@ We'll need Docker, and (at least) [curl](https://curl.haxx.se/), [git](https://g
 On Ubuntu and other Debian-like systems:
 
 ```
-sudo apt-get update
 sudo apt-get install curl git mysql-client
 ```
 
