@@ -3,7 +3,7 @@ This document describes the steps required to set up a Docker-based environment 
 * **[Automated](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#running_man-running-the-automated-tests)**: Integration tests using the [Mocha](https://mochajs.org/) test framework (Node.js), and 
 * **[Interactive](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#telephone_receiver-interactive-tests)**: These are "live" tests using actual calls, involving user participation.
 
-The steps detailed in this document have been successfully completed on Ubuntu 16.04.
+The steps detailed in this document have been successfully completed on Ubuntu 16.04. Results on other systems may vary.
 
 ### Prerequisites
 
