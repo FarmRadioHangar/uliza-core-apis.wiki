@@ -1,7 +1,7 @@
 This document describes the steps required to set up a Docker-based test environment for the registration service; as well as two sets of tests; 
 
-* Automated: expl, and 
-* Interactive: expl.
+* Automated: Integration tests using the [Mocha](https://mochajs.org/) test framework, and 
+* Interactive: These are "live" tests using actual calls, requiring user participation.
 
 ### Prerequisites
 
