@@ -31,7 +31,7 @@ su - ${USER}
 
 #### Node and npm
 
-Install [Node.js](https://nodejs.org) and the [npm](https://www.npmjs.com/get-npm) tool. Instructions for Ubuntu 16.04 can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-16-04).
+Install [Node.js](https://nodejs.org) and the [npm](https://www.npmjs.com/get-npm) tool. Instructions for Ubuntu 16.04 can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-16-04). Run the command `node --version && npm --version` to verify the installation.
 
 ### Clone this repository
 
