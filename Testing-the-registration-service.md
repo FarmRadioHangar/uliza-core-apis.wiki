@@ -5,7 +5,7 @@ This document describes the steps involved to set up a Docker-based test environ
 
 ### Prerequisites
 
-We'll need Docker, and (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. A full MySQL server installation is *not* required. **A reliable and reasonably fast Internet connection is necessary for building the Docker images.**
+We'll need Docker, Node, npm, and (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. A full MySQL server installation is *not* required. **A reliable and reasonably fast Internet connection is necessary for building the Docker images.**
 
 On Ubuntu and other Debian-like systems:
 
@@ -29,9 +29,9 @@ sudo usermod -aG docker ${USER}
 su - ${USER}
 ```
 
-#### Node & npm
+#### Node and npm
 
-@TODO
+Install [Node.js](https://nodejs.org) and the [npm](https://www.npmjs.com/get-npm) tool. Instructions for Ubuntu 16.04 can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-16-04).
 
 ### Clone this repository
 
