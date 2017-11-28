@@ -30,7 +30,7 @@ sudo usermod -aG docker ${USER}
 su - ${USER}
 ```
 
-#### Clone this repository
+### Clone this repository
 
 ```bash
 git clone https://github.com/FarmRadioHangar/uliza-core-apis
