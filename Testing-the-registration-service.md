@@ -89,24 +89,24 @@ Next review the output of this command:
 ```bash
 docker ps \
   --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}" \
-  --filter="name=ulizatests_*"
+  --filter="name=ulizatests*"
 ```
 
 It should be a list of four running containers. 
 
 ```
 IMAGE                            NAMES                   PORTS
-farmradio/registration_service   ulizatests_middleware   0.0.0.0:32771->3034/tcp
-farmradio/uliza_api              ulizatests_api          0.0.0.0:32770->8000/tcp
-farmradio/voto_mock_api          ulizatests_voto         0.0.0.0:32769->8089/tcp
-mysql:5.7                        ulizatests_db           0.0.0.0:32768->3306/tcp
+farmradio/registration_service   ulizatestsmiddleware   0.0.0.0:32771->3034/tcp
+farmradio/uliza_api              ulizatestsapi          0.0.0.0:32770->8000/tcp
+farmradio/voto_mock_api          ulizatestsvoto         0.0.0.0:32769->8089/tcp
+mysql:5.7                        ulizatestsdb           0.0.0.0:32768->3306/tcp
 ```
 
 The following link will generate an url pointing to the API endpoint for the Uliza Participants resource.
 
 ```bash
 echo -e "http://$(docker ps \
-  --filter "name=ulizatests_api" \
+  --filter "name=ulizatestsapi" \
   --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/participants"
 ```
 
