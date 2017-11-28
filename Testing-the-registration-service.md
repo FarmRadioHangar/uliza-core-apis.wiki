@@ -1,4 +1,7 @@
-This document describes the steps required to set up a test environment for the registration service.
+This document describes the steps required to set up a Docker-based test environment for the registration service; as well as two sets of tests; 
+
+* Automated: expl, and 
+* Interactive: expl.
 
 ### Prerequisites
 
@@ -112,4 +115,4 @@ to install the NPM package dependencies listed in `package.json`. Then, to run t
 npm test
 ```
 
-### Live tests
+### :telephone_receiver: Interactive tests
