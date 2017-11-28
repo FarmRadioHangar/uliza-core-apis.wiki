@@ -40,11 +40,11 @@ Make a note of the location of the cloned repo. In the remainder of this page, w
 
 ### :wrench: Building the test images
 
-In addition to the MySQL database, which is readily available from Docker Hub, three images are required:
+In addition to the MySQL database, which is readily available from Docker Hub, three custom images are required:
 
 1. The registration middleware;
 2. A mock VOTO API (used in the automated tests); and
-3. The Uliza API
+3. The Uliza API server.
 
 To build these, from the project base directory, run the following commands:
 
