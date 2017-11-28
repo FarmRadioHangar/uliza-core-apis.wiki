@@ -43,6 +43,8 @@ until mysqladmin ping \
 
 #### Create a mock VOTO API container
 
+This service is used in the Mocha-based tests. It mimics the behavior of the VOTO API and delivers mock responses for a number of endpoints used in the registration process.
+
 ```bash
 docker run \
   -d \
@@ -114,6 +116,8 @@ mysql:5.7                        ulizatestsdb           0.0.0.0:32768->3306/tcp
 ```
 
 #### API url
+
+This url can be used to interact with the Uliza API, either using a command-line tool such as curl, or using the browsable API.
 
 ```
 echo -e "http://$(docker ps \
