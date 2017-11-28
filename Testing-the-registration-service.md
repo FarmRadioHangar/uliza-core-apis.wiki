@@ -1,3 +1,5 @@
+This document describes the steps required to set up a test environment for the registration service.
+
 ### Prerequisites
 
 We'll need Docker, and (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. A full MySQL server installation is *not* required.
