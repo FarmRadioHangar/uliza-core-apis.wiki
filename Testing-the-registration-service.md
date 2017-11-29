@@ -197,7 +197,7 @@ Create a test survey in VOTO; and under "Advanced Options";
 
 #### Survey-tree association
 
-Next, we need to associate the survey with the registration tree. This is established through the `/voto_survey_registration_tree` Uliza API endpoint.
+Next, we need to associate the survey with the registration tree. This link is established through the `/voto_survey_registration_tree` Uliza API endpoint.
 
 ```bash
 SURVEY_ID=89324
