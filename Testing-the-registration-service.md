@@ -128,7 +128,7 @@ Open this url in a web browser. This should give you the browsable API user inte
 
 ### :running_man: Running the automated tests
 
-From within the same directory ({PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/), run
+From within the same directory (i.e., {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/), run
 
 ```bash
 npm install
