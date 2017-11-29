@@ -189,7 +189,7 @@ From a new terminal window, run
 docker exec -it ulizatestsmiddleware ./ngrok http 3034
 ```
 
-This will open up a tunnel to port 3034 on localhost, which is required for the registration middleware to receive webhook notifications. Leave the ngrok session running throughout the tests.
+This will open up a tunnel to port 3034 on localhost, inside the registration service container. This is necessary for the server to receive webhook notifications. Make sure you leave the ngrok session running throughout the tests.
 
 ![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
