@@ -235,3 +235,15 @@ curl \
 #### Faking webhooks
 
 Another useful interactive test strategy is to send "fake" webhooks directly to the registration service.
+
+```bash
+SURVEY_ID=xxxxx
+PHONE=xxxxxxxxxxxx
+curl \
+  -X POST \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d "question_id=127375&survey_id=$SURVEY_ID&response_type=1&content_type=1&subscriber_phone=$PHONE" \
+  http://$(docker ps \
+    --filter "name=ulizatestsmiddleware" \
+    --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/responses
+```
