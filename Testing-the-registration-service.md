@@ -219,6 +219,10 @@ curl \
 
 #### Tailing log output
 
+TODO
+
+(screenshot)
+
 ```bash
 read -p 'VOTO API key: ' VOTO_API_KEY && \
 read -p 'Survey ID: ' SURVEY_ID && \
