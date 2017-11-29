@@ -2,7 +2,7 @@ This page explains the individual commands in the [containers.sh](https://raw.gi
 
 #### Discard containers left over from previous tests
 
-To avoid "name already in use" errors in subsequent commands; we first stop and remove any containers with names beginning with `ulizatests`.
+To avoid "name already in use" errors in subsequent commands; we first stop and remove any existing containers with names beginning with `ulizatests`.
 
 ```bash
 docker rm --force $(docker ps -aq --filter "name=ulizatests*") 2> /dev/null
