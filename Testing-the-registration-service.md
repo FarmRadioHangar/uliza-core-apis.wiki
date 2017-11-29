@@ -177,3 +177,9 @@ mysql:5.7                        ulizatestsdb           0.0.0.0:32783->3306/tcp
 ```
 
 #### Ngrok
+
+From a new terminal window, run
+
+```bash
+docker exec -it ulizatestsmiddleware ./ngrok http 3034
+```
