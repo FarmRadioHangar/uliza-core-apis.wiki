@@ -47,6 +47,12 @@ Make a note of the location of the cloned repo. In the remainder of this page, w
 
 In addition to the MySQL database, which is readily available from Docker Hub, three custom images are required:
 
+| ssss |            |   |
+|------|------------|---|
+| x    | Dockerfile | x |
+| x    | x          | x |
+| x    | x          | x |
+
 1. The registration middleware itself;
 2. A mock VOTO API (used in the automated tests); and
 3. The Uliza API server.
