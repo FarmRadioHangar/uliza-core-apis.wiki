@@ -197,7 +197,7 @@ To create the webhook url, append `/responses` to the ngrok tunnel url, indicate
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
-* Enter this url (`http://xxxxxxxx.ngrok.io/responses`) in the webhook "Destination" field, and 
+* Enter this url (`http://xxxxxxxx.ngrok.io/responses`) in the webhook "Destination" field (replace "xxxxxxxx" with your ngrok tunnel's subdomain), and 
 * Select **POST** in the "Method" drop-down.
 
 #### Survey-tree association
@@ -230,10 +230,11 @@ curl \
 Instead of specifying the webhook url from the web admin interface, these values can also be given as parameters in the request to schedule the call. In this case, add two field-value pairs to the previous command; `webhook_url` and `webhook_method`:
 
 ```bash
+read -p 'Ngrok tunnel subdomain: ' NGROK_SUBDOMAIN && \
 curl \
   -X POST \
   ...
-  -F 'webhook_url=http://xxxxxxxx.ngrok.io/responses' \
+  -F "webhook_url=http://$NGROK_SUBDOMAIN.ngrok.io/responses" \
   -F 'webhook_method=POST' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
