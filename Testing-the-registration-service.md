@@ -205,8 +205,8 @@ Create a test survey in VOTO; and under "Advanced Options";
 Next, we need to associate the survey with a registration tree. This link is established through the `/voto_survey_registration_tree` Uliza API endpoint. After creating a tree in VOTO, use the following script to enter the survey and tree IDs, and subsequently POST this information to the Uliza API. 
 
 ```bash
-read -p 'VOTO Survey ID: ' SURVEY_ID
-read -p 'VOTO Tree ID: ' TREE_ID
+read -p 'VOTO Survey ID: ' SURVEY_ID && \
+read -p 'VOTO Tree ID: ' TREE_ID && \
 curl \
   -XPOST \
   -H 'Content-Type: application/json' \
@@ -216,11 +216,14 @@ curl \
 ```
 
 ```bash
+read -p 'VOTO API key: ' VOTO_API_KEY && \
+read -p 'Survey ID: ' SURVEY_ID && \
+read -p 'Test phone number: ' PHONE_NUMBER && \
 curl \
   -X POST \
-  -F 'api_key=xxxxxxxxxxxxxxxxxxxxxxxxx' \
-  -F 'survey_id=xxxxxx' \
-  -F 'send_to_phones=xxxxxxxxxxxx' \
+  -F "api_key=$VOTO_API_KEY" \
+  -F "survey_id=$SURVEY_ID" \
+  -F "send_to_phones=$PHONE_NUMBER" \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
 
@@ -240,8 +243,8 @@ curl \
 Another useful interactive test strategy is to send "fake" webhooks directly to the registration service.
 
 ```bash
-SURVEY_ID=xxxxx
-PHONE=xxxxxxxxxxxx
+read -p 'Survey ID: ' SURVEY_ID && \
+read -p 'Test phone number: ' PHONE_NUMBER && \
 curl \
   -X POST \
   -H 'Content-Type: application/x-www-form-urlencoded' \
@@ -250,7 +253,7 @@ question_id=127375&\
 survey_id=$SURVEY_ID&\
 response_type=1&\
 content_type=1&\
-subscriber_phone=$PHONE" \
+subscriber_phone=$PHONE_NUMBER" \
   http://$(docker ps \
     --filter "name=ulizatestsmiddleware" \
     --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/responses
