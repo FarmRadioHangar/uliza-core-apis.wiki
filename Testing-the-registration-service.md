@@ -138,7 +138,10 @@ npm test
 
 No actual calls are scheduled during these tests. Once verified that the automated tests pass without errors, we can proceed to test the system using real calls by pointing the registration service to the VOTO API.
 
-* Use the [issue tracker](https://github.com/FarmRadioHangar/uliza-core-apis/issues) to report any errors. Make sure all errors are resolved before proceeding with the interactive tests.
+#### Errors
+
+* Use the [issue tracker](https://github.com/FarmRadioHangar/uliza-core-apis/issues) to report any errors. 
+* Make sure all errors are resolved before proceeding with the interactive tests.
 
 ### :telephone_receiver: Interactive tests
 
