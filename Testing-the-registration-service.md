@@ -197,7 +197,7 @@ To create the webhook url, append `/responses` to the ngrok tunnel url, indicate
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
-* Enter this url (`http://xxxxxxxx.ngrok.io/responses`) in the webhook "Destination" field (replace "xxxxxxxx" with your ngrok tunnel's subdomain), and 
+* Enter this url (`http://xxxxxxxx.ngrok.io/responses`, where "xxxxxxxx" is the subdomain of your ngrok tunnel) in the webhook "Destination" field, and 
 * Select **POST** in the "Method" drop-down.
 
 #### Survey-tree association
