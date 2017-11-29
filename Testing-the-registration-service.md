@@ -47,7 +47,7 @@ Make a note of the location of the cloned repo. In the remainder of this page, w
 
 In addition to the MySQL database, which is readily available from Docker Hub, three custom images are required:
 
-|    | Description                                  | Repository | 
+|    | Description                                  | Repository |                                |
 |----|----------------------------------------------|------------|--------------------------------|
 | 1. | Registration middleware                      | farmradio/registration_service | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/registration-middleware/Dockerfile) |
 | 2. | Mock VOTO API (used in the automated tests)  | farmradio/voto_mock_api        | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/voto-mock-api/Dockerfile) |
