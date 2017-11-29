@@ -141,8 +141,10 @@ No actual calls are scheduled during these tests. Once verified that the automat
 #### Errors
 
 * Use the [issue tracker](https://github.com/FarmRadioHangar/uliza-core-apis/issues) to report any errors. 
-* Make sure all errors are resolved before proceeding with the interactive tests.
+* Make sure all errors are resolved before proceeding to the interactive tests.
 
 ### :telephone_receiver: Interactive tests
+
+
 
 @TODO
