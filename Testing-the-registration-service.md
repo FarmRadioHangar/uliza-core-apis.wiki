@@ -175,3 +175,5 @@ farmradio/registration_service   ulizatestsmiddleware   0.0.0.0:32785->3034/tcp
 farmradio/uliza_api              ulizatestsapi          0.0.0.0:32784->8000/tcp
 mysql:5.7                        ulizatestsdb           0.0.0.0:32783->3306/tcp
 ```
+
+#### Ngrok
