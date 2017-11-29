@@ -183,3 +183,5 @@ From a new terminal window, run
 ```bash
 docker exec -it ulizatestsmiddleware ./ngrok http 3034
 ```
+
+![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/ngrok.png)
