@@ -221,7 +221,7 @@ curl \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
 
-Instead of specifying the webhook url from the web admin interface, these can also give as parameters in the request to send the call. In this case, add the following two lines to the previous command.
+Instead of specifying the webhook url from the web admin interface, these can also give as parameters in the request to send the call. In this case, add two field-value pairs to the previous command; `webhook_url` and `webhook_method`:
 
 ```bash
 curl \
