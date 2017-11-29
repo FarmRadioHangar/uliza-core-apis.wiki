@@ -84,7 +84,10 @@ source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-ap
 
 When prompted, confirm overwriting the `.env` file with the new port assignments.
 
-Next review the output of this command:
+| ssss |
+|------|
+
+Next, review the output of this command:
 
 ```bash
 docker ps \
