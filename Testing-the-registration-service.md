@@ -195,6 +195,10 @@ Create a test survey in VOTO; and under "Advanced Options";
 * Enter this url (`http://xxxxxxxx.ngrok.io/response`) in the webhook "Destination" field, and 
 * Select **POST** in the "Method" drop-down.
 
+#### Survey-tree association
+
+Next, we need to associate the survey with the registration tree. This is established through the `/voto_survey_registration_tree` Uliza API endpoint.
+
 ```bash
 SURVEY_ID=89324
 TREE_ID=19278
