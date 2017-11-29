@@ -47,15 +47,11 @@ Make a note of the location of the cloned repo. In the remainder of this page, w
 
 In addition to the MySQL database, which is readily available from Docker Hub, three custom images are required:
 
-| ssss |            |   |
-|------|------------|---|
-| x    | Dockerfile | x |
-| x    | x          | x |
-| x    | x          | x |
-
-1. The registration middleware itself;
-2. A mock VOTO API (used in the automated tests); and
-3. The Uliza API server.
+|    | Description                                  | Dockerfile | Repository                     |
+|----|----------------------------------------------|------------|--------------------------------|
+| 1. | Registration middleware                      | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/registration-middleware/Dockerfile) | farmradio/registration_service |
+| 2. | Mock VOTO API (used in the automated tests)  | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/voto-mock-api/Dockerfile) | farmradio/voto_mock_api        |
+| 3. | Uliza API server                             | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/django-api/Dockerfile) | farmradio/uliza_api            |
 
 To build these, from the project base directory, run the following commands:
 
