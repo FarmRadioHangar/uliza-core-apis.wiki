@@ -225,6 +225,7 @@ Instead of specifying the webhook url from the web admin interface, these can al
 
 ```bash
 curl \
+  -X POST \
   ...
   -F 'webhook_url=http://xxxxxxxx.ngrok.io/response' \
   -F 'webhook_method=POST' \
