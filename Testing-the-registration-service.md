@@ -1,7 +1,7 @@
 This document describes, in depth, the steps required to set up and operate a Docker-based environment for testing the Uliza registration service middleware, using two different test strategies:
 
 * **[Automated](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#running_man-running-the-automated-tests)**: Integration tests using the [Mocha](https://mochajs.org/) test framework (Node.js), and 
-* **[Interactive](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#telephone_receiver-interactive-tests)**: These are "live" tests using actual calls, involving user participation.
+* **[Interactive](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#telephone_receiver-interactive-tests)**: These are "live" tests involving actual calls and user participation.
 
 The steps detailed in this document have been successfully completed on Ubuntu 16.04. Results on other systems may vary.
 
