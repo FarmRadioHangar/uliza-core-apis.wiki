@@ -188,9 +188,9 @@ This will open up a tunnel to localhost which is required for the registration m
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/ngrok.gif)
 
-To create the webhook url, append `/response` to the ngrok tunnel url, corresponding to the red rectangle in the screenshot. In this example, it would be `http://3cc2605c.ngrok.io/response`.
+To create the webhook url, append `/response` to the ngrok tunnel url, corresponding to that indicated by a red rectangle in the screenshot.
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
-* Enter this url in the webhook "Destination" field, and 
+* Enter this url (`http://xxxxxxxx.ngrok.io/response`) in the webhook "Destination" field, and 
 * Select **POST** in the "Method" drop-down.
