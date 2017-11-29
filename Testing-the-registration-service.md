@@ -86,7 +86,7 @@ When prompted, confirm overwriting the `.env` file with the new port assignments
 
 | Known issue |
 |------|
-| ssss |
+| The Django migrations seem to fail sometimes with an error: `Unable to create the django_migrations table ((1050, "Table 'django_migrations' already exists"))` |
 
 Next, review the output of this command:
 
