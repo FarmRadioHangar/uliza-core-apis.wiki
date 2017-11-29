@@ -100,6 +100,10 @@ docker exec -it ulizatestsapi ./django.sh makemigrations
 docker exec -it ulizatestsapi ./django.sh migrate
 ```
 
+| Known issue |
+|------|
+| The Django migrations seem to fail sometimes with an error: `Unable to create the django_migrations table ((1050, "Table 'django_migrations' already exists"))`, which results in some tables missing. Right now I am not sure why this happens, but as a workaround, simply run the script again. |
+
 #### List running containers
 ```bash
 docker ps --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}"
