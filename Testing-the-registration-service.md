@@ -207,7 +207,7 @@ TREE_ID=19278
 curl \
   -XPOST \
   -H 'Content-Type: application/json' \
-  -d '{"voto_survey_id":$SURVEY_ID,"voto_tree_id":$TREE_ID}' \
+  -d "{\"voto_survey_id\":$SURVEY_ID,\"voto_tree_id\":$TREE_ID}" \
   http://$(docker ps --filter "name=ulizatestsapi" --format "{{.Ports}}" \
   | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/voto_survey_registration_tree/ 
 ```
