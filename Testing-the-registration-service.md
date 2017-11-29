@@ -84,8 +84,9 @@ source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-ap
 
 When prompted, confirm overwriting the `.env` file with the new port assignments.
 
-| ssss |
+| Known issue |
 |------|
+| ssss |
 
 Next, review the output of this command:
 
