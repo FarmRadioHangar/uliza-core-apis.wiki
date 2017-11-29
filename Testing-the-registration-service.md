@@ -190,11 +190,11 @@ This will open up a tunnel to port 3034 on localhost, which is required for the 
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/ngrok.gif)
 
-To create the webhook url, append `/response` to the ngrok tunnel url, corresponding to that indicated by a red rectangle in the screenshot.
+To create the webhook url, append `/responses` to the ngrok tunnel url, corresponding to that indicated by a red rectangle in the screenshot.
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
-* Enter this url (`http://xxxxxxxx.ngrok.io/response`) in the webhook "Destination" field, and 
+* Enter this url (`http://xxxxxxxx.ngrok.io/responses`) in the webhook "Destination" field, and 
 * Select **POST** in the "Method" drop-down.
 
 #### Survey-tree association
@@ -227,7 +227,7 @@ Instead of specifying the webhook url from the web admin interface, these values
 curl \
   -X POST \
   ...
-  -F 'webhook_url=http://xxxxxxxx.ngrok.io/response' \
+  -F 'webhook_url=http://xxxxxxxx.ngrok.io/responses' \
   -F 'webhook_method=POST' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
