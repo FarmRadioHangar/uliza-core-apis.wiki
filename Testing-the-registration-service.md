@@ -220,3 +220,8 @@ curl \
   -F 'send_to_phones=xxxxxxxxxxxx' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
+
+```bash
+  -F 'webhook_url=http://xxxxxxxx.ngrok.io/response'
+  -F 'webhook_method=POST'
+```
