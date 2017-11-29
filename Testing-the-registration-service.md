@@ -192,7 +192,7 @@ This will open up a tunnel to port 3034 on localhost, which is required for the 
 
 ![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
-To create the webhook url, append `/responses` to the ngrok tunnel url, corresponding to that indicated by a red rectangle in the screenshot.
+To create the webhook url, append `/responses` to the ngrok tunnel url, indicated by a red rectangle in the screenshot.
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
@@ -201,11 +201,11 @@ Create a test survey in VOTO; and under "Advanced Options";
 
 #### Survey-tree association
 
-Next, we need to associate the survey with the registration tree. This link is established through the `/voto_survey_registration_tree` Uliza API endpoint.
+Next, we need to associate the survey with a registration tree. This link is established through the `/voto_survey_registration_tree` Uliza API endpoint. After creating a tree in VOTO, use the following script to enter the survey and tree IDs, and subsequently POST this information to the Uliza API. 
 
 ```bash
-SURVEY_ID=xxxxx
-TREE_ID=xxxxx
+read -p 'VOTO Survey ID: ' SURVEY_ID
+read -p 'VOTO Tree ID: ' TREE_ID
 curl \
   -XPOST \
   -H 'Content-Type: application/json' \
