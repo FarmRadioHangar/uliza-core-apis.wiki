@@ -150,3 +150,20 @@ For the live tests, we will run the `containers.sh` script again, this time pass
 ```bash
 curl https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh | bash -s live
 ```
+
+Running,
+
+```bash
+docker ps \
+  --format="table {{.Image}}\t{{.Names}}\t{{.Ports}}" \
+  --filter="name=ulizatests*"
+```
+
+we should now have three running containers:
+
+```
+IMAGE                            NAMES                  PORTS
+farmradio/registration_service   ulizatestsmiddleware   0.0.0.0:32785->3034/tcp
+farmradio/uliza_api              ulizatestsapi          0.0.0.0:32784->8000/tcp
+mysql:5.7                        ulizatestsdb           0.0.0.0:32783->3306/tcp
+```
