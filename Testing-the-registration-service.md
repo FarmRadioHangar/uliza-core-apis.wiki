@@ -187,3 +187,10 @@ docker exec -it ulizatestsmiddleware ./ngrok http 3034
 This will open up a tunnel to localhost which is required for the registration middleware to receive webhooks. Leave the ngrok session running throughout the tests.
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/ngrok.gif)
+
+To create the webhook url, append `/response` to the ngrok tunnel url, corresponding to the red rectangle in the screenshot. In this example, it would be `http://3cc2605c.ngrok.io/response`.
+
+Create a test survey in VOTO; and under "Advanced Options"; 
+
+* Enter this url in the webhook "Destination" field, and 
+* Select **POST** in the "Method" drop-down.
