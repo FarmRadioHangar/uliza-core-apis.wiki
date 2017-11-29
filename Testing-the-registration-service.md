@@ -231,3 +231,7 @@ curl \
   -F 'webhook_method=POST' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
+
+#### Faking webhooks
+
+Another useful interactive test strategy is to send "fake" webhooks directly to the registration service.
