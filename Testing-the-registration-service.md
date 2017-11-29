@@ -22,7 +22,7 @@ Install [Docker](https://www.docker.com/community-edition). Instructions for Ubu
 ```bash
 sudo systemctl status docker
 ```
-![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/docker_running.png)
+![Docker daemon is running](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/docker_running.png)
 
 :warning: **Note:** As described in the Digital Ocean article, make sure to add your username to the `docker` group, allowing for the command to be invoked without having to use `sudo`. This is assumed in the instructions given below.
 
@@ -124,7 +124,7 @@ http://0.0.0.0:xxxxx/api/v1/participants
 
 Open this url in a web browser. This should give you the browsable API user interface:
 
-![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/browsable_api.png)
+![Django browsable API](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/browsable_api.png)
 
 ### :running_man: Running the automated tests
 
@@ -140,7 +140,7 @@ to install the npm package dependencies listed in `package.json`. Then, to run t
 npm test
 ```
 
-![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/mocha.png)
+![Mocha tests](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/mocha.png)
 
 No actual calls are scheduled during these tests. Once verified that the automated tests pass without errors, we can proceed to test the system using real calls by pointing the registration service to the VOTO API.
 
@@ -190,7 +190,7 @@ docker exec -it ulizatestsmiddleware ./ngrok http 3034
 
 This will open up a tunnel to port 3034 on localhost, which is required for the registration middleware to receive webhook notifications. Leave the ngrok session running throughout the tests.
 
-![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
+![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
 To create the webhook url, append `/responses` to the ngrok tunnel url, corresponding to that indicated by a red rectangle in the screenshot.
 
