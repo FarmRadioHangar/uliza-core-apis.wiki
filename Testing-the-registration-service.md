@@ -1,4 +1,4 @@
-This document describes, in depth, the steps required to set up a Docker-based environment for testing the registration service; as well as two types of tests; 
+This document describes, in depth, the steps required to set up and operate a Docker-based environment for testing the registration service, using two different test strategies:
 
 * **[Automated](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#running_man-running-the-automated-tests)**: Integration tests using the [Mocha](https://mochajs.org/) test framework (Node.js), and 
 * **[Interactive](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#telephone_receiver-interactive-tests)**: These are "live" tests using actual calls, involving user participation.
