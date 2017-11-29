@@ -221,7 +221,12 @@ curl \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
 
+Instead of specifying the webhook url from the web admin interface, these can also give as parameters in the request to send the call. In this case, add the following two lines to the previous command.
+
 ```bash
+curl \
+  ...
   -F 'webhook_url=http://xxxxxxxx.ngrok.io/response'
-  -F 'webhook_method=POST'
+  -F 'webhook_method=POST' \
+  https://go.votomobile.org/api/v1/outgoing_calls
 ```
