@@ -226,7 +226,7 @@ Instead of specifying the webhook url from the web admin interface, these can al
 ```bash
 curl \
   ...
-  -F 'webhook_url=http://xxxxxxxx.ngrok.io/response'
+  -F 'webhook_url=http://xxxxxxxx.ngrok.io/response' \
   -F 'webhook_method=POST' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
