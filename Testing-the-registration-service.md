@@ -202,12 +202,21 @@ Create a test survey in VOTO; and under "Advanced Options";
 Next, we need to associate the survey with the registration tree. This link is established through the `/voto_survey_registration_tree` Uliza API endpoint.
 
 ```bash
-SURVEY_ID=89324
-TREE_ID=19278
+SURVEY_ID=xxxxx
+TREE_ID=xxxxx
 curl \
   -XPOST \
   -H 'Content-Type: application/json' \
   -d "{\"voto_survey_id\":$SURVEY_ID,\"voto_tree_id\":$TREE_ID}" \
   http://$(docker ps --filter "name=ulizatestsapi" --format "{{.Ports}}" \
   | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/voto_survey_registration_tree/ 
+```
+
+```bash
+curl \
+  -X POST \
+  -F 'api_key=xxxxxxxxxxxxxxxxxxxxxxxxx' \
+  -F 'survey_id=xxxxxx' \
+  -F 'send_to_phones=xxxxxxxxxxxx' \
+  https://go.votomobile.org/api/v1/outgoing_calls
 ```
