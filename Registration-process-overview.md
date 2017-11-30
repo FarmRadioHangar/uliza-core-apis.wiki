@@ -20,6 +20,12 @@ The system relates surveys to registration trees through the `uliza_voto_survey_
 | voto_survey_id | UNI |                |
 | voto_tree_id   |     |                |
 
+Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees.
+
+| id | voto_survey_id | voto_tree_id |
+|----|----------------|--------------|
+| 1  | 512            | 42           |
+
 #### 2. Survey response
 
 #### 3. Response webhook
