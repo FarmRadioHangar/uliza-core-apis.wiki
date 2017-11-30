@@ -12,6 +12,16 @@
 
 #### 1. Survey-Tree association
 
+The system relates surveys to registration trees
+
++----------------+-----+----------------+
+| Field          | Key | Extra          |
++----------------+-----+----------------+
+| id             | PRI | auto_increment |
+| voto_survey_id | UNI |                |
+| voto_tree_id   |     |                |
++----------------+-----+----------------+
+
 #### 2. Survey response
 
 #### 3. Response webhook
