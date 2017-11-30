@@ -26,6 +26,12 @@ Because of the `voto_survey_id` field uniqueness constraint, the data in this ta
 |----|----------------|--------------|
 | 1  | 512            | 42           |
 
+```curl
+curl -XPOST -H 'Content-Type: application/json' \
+  -d '{"voto_survey_id": 512, "voto_tree_id": 42}' \
+  http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
+```
+
 #### 2. Survey response
 
 #### 3. Response webhook
