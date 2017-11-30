@@ -209,6 +209,7 @@ For example, the following request associates survey 808 with tree 42.
 ```bash
 curl -XPOST -H 'Content-Type: application/json' \
   -d '{"voto_survey_id": 808, "voto_tree_id": 42}' \
+  http://0.0.0.0:xxxxx/api/v1/voto_survey_registration_tree/
 ```
 
 After creating a tree in VOTO, use the following script to enter the survey and tree IDs, and subsequently POST this information to the Uliza API. 
