@@ -10,18 +10,18 @@
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/g3544.png)
 
-#### 1. Survey-Tree Association
+#### 1. Survey-Tree association
 
-#### 2. Survey Response
+#### 2. Survey response
 
-#### 3. Response Webhook
+#### 3. Response webhook
 
-#### 4. Register Participant
+#### 4. Create participant
 
-#### 5. Record Registration Call
+#### 5. Create registration call
 
-#### 6. Schedule Call
+#### 6. Schedule call
 
-#### 7. Call Status Updates
+#### 7. Call status updates
 
-#### 8. Update Participant
+#### 8. Register participant
