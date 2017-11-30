@@ -36,6 +36,14 @@ curl \
 
 Since only one registration tree can be associated with a specific survey, to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
 
+```bash
+curl \
+  -XPATCH \
+  -H 'Content-Type: application/json' \
+  -d '{"voto_tree_id": 700}' \
+  http://{__ULIZA__}/api/v1/voto_survey_registration_tree/512/
+```
+
 #### 2. Survey response
 
 #### 3. Response webhook
