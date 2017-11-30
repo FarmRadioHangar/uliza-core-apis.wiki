@@ -228,6 +228,8 @@ curl \
 
 #### Tailing log output
 
+For debugging purposes, it is useful to tail the log output of the different containers. In separate terminal windows, run the following two commands:
+
 ```bash
 docker logs --follow ulizatestsapi
 ```
@@ -235,8 +237,6 @@ docker logs --follow ulizatestsapi
 ```bash
 docker logs --follow ulizatestsmiddleware
 ```
-
-TODO
 
 (screenshot)
 
