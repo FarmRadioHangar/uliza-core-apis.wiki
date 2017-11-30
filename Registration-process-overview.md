@@ -26,7 +26,7 @@ Because of the `voto_survey_id` field uniqueness constraint, the data in this ta
 |----|----------------|--------------|
 | 1  | 512            | 42           |
 
-The above tuple links survey 512 to tree 42. Assuming an entry does not already exist for this survey, the following API request can be used to create this association.
+The above tuple links survey 512 to tree 42. Assuming an entry does not already exist for this survey, the following API request can be used to create the association.
 
 ```bash
 curl \
