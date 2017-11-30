@@ -32,6 +32,8 @@ curl -XPOST -H 'Content-Type: application/json' \
   http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
 ```
 
+Since only one registration tree can be associated with a specific survey, to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
+
 #### 2. Survey response
 
 #### 3. Response webhook
