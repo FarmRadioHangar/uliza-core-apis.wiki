@@ -84,7 +84,7 @@ Then, to create the Docker containers, either
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
-When prompted, confirm overwriting the `.env` file with the new port assignments.
+When prompted, confirm overwriting the `.env` file with the new port assignments. Inspect the contents of this file using the command `cat .env`.
 
 | Known issue |
 |------|
