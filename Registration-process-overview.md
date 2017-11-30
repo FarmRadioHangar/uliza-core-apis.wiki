@@ -12,15 +12,13 @@
 
 #### 1. Survey-Tree association
 
-The system relates surveys to registration trees
+The system relates surveys to registration trees through the `uliza_voto_survey_registration_tree` database table.
 
-|----------------|-----|----------------|
 | Field          | Key | Extra          |
 |----------------|-----|----------------|
 | id             | PRI | auto_increment |
 | voto_survey_id | UNI |                |
 | voto_tree_id   |     |                |
-|----------------|-----|----------------|
 
 #### 2. Survey response
 
