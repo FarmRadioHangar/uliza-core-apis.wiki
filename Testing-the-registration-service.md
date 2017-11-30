@@ -228,6 +228,14 @@ curl \
 
 #### Tailing log output
 
+```bash
+docker logs --follow ulizatestsapi
+```
+
+```bash
+docker logs --follow ulizatestsmiddleware
+```
+
 TODO
 
 (screenshot)
