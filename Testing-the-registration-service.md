@@ -84,7 +84,18 @@ Then, to create the Docker containers, either
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
 
-When prompted, confirm overwriting the `.env` file with the new port assignments. Inspect the contents of this file using the command `cat .env`.
+When prompted, confirm overwriting the `.env` file with the new port assignments. Inspect the contents of this file using the command `cat .env`. :cat2: 
+
+```
+REG_SERVICE_URL=http://0.0.0.0:32779
+DB_HOST=0.0.0.0
+DB_PORT=32776
+ULIZA_API_URL=http://0.0.0.0:32778/api/v1
+VOTO_API_URL=http://0.0.0.0:32777/api/v1
+VOTO_API_KEY=XXX_TEST_KEY_XXX
+```
+
+(ports will most likely be different)
 
 | Known issue |
 |------|
