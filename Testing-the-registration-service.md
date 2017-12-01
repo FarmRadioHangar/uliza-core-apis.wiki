@@ -240,7 +240,7 @@ curl \
   | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/voto_survey_registration_tree/ 
 ```
 
-> **Note:** Only one registration tree can be associated with a specific survey. That is, the relation constitutes a [partial function](https://en.wikipedia.org/wiki/Partial_function) between surveys and trees. Therefore, if you want to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
+> **Note:** At most one registration tree can be associated with any given survey. That is, the relation constitutes a [partial function](https://en.wikipedia.org/wiki/Partial_function) between surveys and trees. Therefore, if you want to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
 
 #### Tailing log output
 
