@@ -86,6 +86,8 @@ source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-ap
 
 When prompted, confirm overwriting the `.env` file with the new port assignments. Inspect the contents of this file using the command `cat .env`. :cat2: 
 
+*Example output:*
+
 ```
 REG_SERVICE_URL=http://0.0.0.0:32779
 DB_HOST=0.0.0.0
@@ -108,6 +110,8 @@ docker ps \
 ```
 
 It should be a list of four running containers. 
+
+*Example output:*
 
 ```
 IMAGE                            NAMES                   PORTS
