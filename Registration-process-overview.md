@@ -84,7 +84,7 @@ curl \
 
 A VOTO survey must be configured to send webhooks to the registration service. Open the survey in VOTO, and under "Advanced Options"; 
 
-* Enter `http://{__REGISTRATION_SERVICE__}/responses` in the webhook "Destination" field, and
+* Enter `http://{__REG_SERVICE__}/responses` in the webhook "Destination" field, and
 * Select **POST** in the "Method" drop-down.
 
 #### 4. Create participant
