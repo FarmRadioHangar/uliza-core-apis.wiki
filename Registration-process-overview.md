@@ -2,7 +2,11 @@
 
 #### 1. Survey-Tree association
 
-For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree. The registration system relates surveys to trees through the `uliza_voto_survey_registration_tree` database table.
+For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed via the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://{__ULIZA__}/api/docs/#voto_survey_registration_tree).
+
+##### 
+
+The registration system relates surveys to trees through the `uliza_voto_survey_registration_tree` database table.
 
 | Field          | Key | Extra          |
 |----------------|-----|----------------|
@@ -52,7 +56,7 @@ curl \
   http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
 ```
 
-Since only one registration tree can be associated with a specific survey, to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
+Since only one registration tree can be associated with any given survey, to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
 
 ```bash
 curl \
