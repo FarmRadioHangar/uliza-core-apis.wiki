@@ -268,7 +268,7 @@ curl \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
 
-Instead of specifying the webhook url from the web admin interface, these values can also be given as parameters in the request to schedule the call. In this case, add two field-value pairs to the previous command; `webhook_url` and `webhook_method`:
+> **Tip:** Instead of specifying the webhook url from the VOTO web admin interface, these values can also be given as parameters in the request to schedule the survey. In this case, add two field-value pairs to the previous command; `webhook_url` and `webhook_method`:
 
 ```bash
 read -p 'Ngrok tunnel subdomain: ' NGROK_SUBDOMAIN && \
