@@ -10,6 +10,14 @@ For a registration call to be scheduled when a participant responds to a VOTO su
 | voto_survey_id | UNI |                |
 | voto_tree_id   |     |                |
 
+```bash
+curl http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ 
+```
+
+```bash
+curl -s http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ | python -m json.tool
+```
+
 Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees. In the following example, we will consider the below tuple, which links the survey with id 512 to tree 42. 
 
 | id | voto_survey_id | voto_tree_id |
@@ -33,6 +41,16 @@ curl \
   -XPATCH \
   -H 'Content-Type: application/json' \
   -d '{"voto_tree_id": 700}' \
+  http://{__ULIZA__}/api/v1/voto_survey_registration_tree/512/
+```
+
+If you use **PUT**, the `voto_tree_id` field must match the id of the resource you are updating. The following request is not valid and will yield an error.
+
+```bash
+curl \
+  -XPUT \
+  -H 'Content-Type: application/json' \
+  -d '{"voto_survey_id": 1, "voto_tree_id": 700}' \
   http://{__ULIZA__}/api/v1/voto_survey_registration_tree/512/
 ```
 
