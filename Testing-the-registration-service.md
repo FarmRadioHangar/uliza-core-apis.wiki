@@ -122,13 +122,13 @@ The following link will generate an url pointing to the API endpoint for the Uli
 ```bash
 echo -e "http://$(docker ps \
   --filter "name=ulizatestsapi" \
-  --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/participants"
+  --format "{{.Ports}}" | sed -n 's/\([0-9.:]*\).*/\1/p')/api/v1/participants/"
 ```
 
 It should look something like the following (where `xxxxx` is the port assigned by the host system to the Uliza API server).
 
 ```
-http://0.0.0.0:xxxxx/api/v1/participants
+http://0.0.0.0:xxxxx/api/v1/participants/
 ```
 
 Open this url in a web browser. This should give you the browsable API user interface:
