@@ -121,7 +121,9 @@ farmradio/voto_mock_api          ulizatestsvoto         0.0.0.0:32769->8089/tcp
 mysql:5.7                        ulizatestsdb           0.0.0.0:32768->3306/tcp
 ```
 
-The following link will generate an url pointing to the API endpoint for the Uliza Participants resource.
+#### Browsable API
+
+The following command will generate an url pointing to the API endpoint for the Uliza Participants resource.
 
 ```bash
 echo -e "http://$(docker ps \
