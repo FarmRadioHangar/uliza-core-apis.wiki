@@ -95,8 +95,6 @@ VOTO_API_URL=http://0.0.0.0:32777/api/v1
 VOTO_API_KEY=XXX_TEST_KEY_XXX
 ```
 
-(ports will most likely be different)
-
 | Known issue |
 |------|
 | The Django migrations seem to fail sometimes with an error: `Unable to create the django_migrations table ((1050, "Table 'django_migrations' already exists"))`, which results in some tables missing. Right now I am not sure why this happens, but as a workaround, simply run the script again. |
