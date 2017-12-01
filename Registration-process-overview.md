@@ -2,7 +2,7 @@
 
 #### 1. Survey-Tree association
 
-The system relates surveys to registration trees through the `uliza_voto_survey_registration_tree` database table.
+For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree. The registration system relates surveys to trees through the `uliza_voto_survey_registration_tree` database table.
 
 | Field          | Key | Extra          |
 |----------------|-----|----------------|
@@ -12,11 +12,13 @@ The system relates surveys to registration trees through the `uliza_voto_survey_
 
 Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees.
 
+In the following example, we will consider the below tuple, which links the survey with id 512 to tree 42. 
+
 | id | voto_survey_id | voto_tree_id |
 |----|----------------|--------------|
 | 1  | 512            | 42           |
 
-The above tuple links survey 512 to tree 42. Assuming an entry does not already exist for this survey, the following API request can be used to create the association.
+Assuming an entry does not already exist for this survey, the following API request can be used to create the association.
 
 ```bash
 curl \
