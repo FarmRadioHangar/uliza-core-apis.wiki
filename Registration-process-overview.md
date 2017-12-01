@@ -4,7 +4,7 @@
 
 For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed via the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://{__ULIZA__}/api/docs/#voto_survey_registration_tree).
 
-##### 
+##### Details
 
 The registration system relates surveys to trees through the `uliza_voto_survey_registration_tree` database table.
 
