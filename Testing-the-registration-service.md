@@ -229,7 +229,7 @@ curl \
 
 #### Tailing log output
 
-For debugging purposes, it is useful to tail the log output of the different containers. To do so, in separate terminal windows, run the following two commands:
+For debugging purposes, it is useful to tail the log output of the different containers. To do so &ndash; in separate terminal windows &ndash; run the following two commands:
 
 ```bash
 docker logs --follow ulizatestsapi
