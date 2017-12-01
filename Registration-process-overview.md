@@ -10,9 +10,7 @@ For a registration call to be scheduled when a participant responds to a VOTO su
 | voto_survey_id | UNI |                |
 | voto_tree_id   |     |                |
 
-Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees.
-
-In the following example, we will consider the below tuple, which links the survey with id 512 to tree 42. 
+Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees. In the following example, we will consider the below tuple, which links the survey with id 512 to tree 42. 
 
 | id | voto_survey_id | voto_tree_id |
 |----|----------------|--------------|
