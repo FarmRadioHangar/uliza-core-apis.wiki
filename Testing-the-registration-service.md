@@ -65,7 +65,7 @@ docker build django-api -t farmradio/uliza_api
 
 > Building the images will take some time. :coffee: Please be patient. 
 
-### Running the test environment
+### Test environment orchestration 
 
 Now that we have the necessary images, make sure you are in `services/tests/registration-middleware/`, relative to the project base directory.
 
