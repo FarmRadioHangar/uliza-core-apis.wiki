@@ -227,7 +227,7 @@ curl -XPOST -H 'Content-Type: application/json' \
   http://0.0.0.0:xxxxx/api/v1/voto_survey_registration_tree/
 ```
 
-After creating a tree in VOTO, use the following script to enter the survey and tree IDs, and subsequently POST this information to the Uliza API. 
+After creating a tree in VOTO, use the following script to enter the survey and tree ids, and subsequently POST this information to the Uliza API. 
 
 ```bash
 read -p 'VOTO Survey ID: ' SURVEY_ID && \
