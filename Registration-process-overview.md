@@ -22,7 +22,7 @@ If Python is installed, you can use the the [JSON Tool](https://docs.python.org/
 curl -s http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ | python -m json.tool
 ```
 
-```
+```json
 [
     {
         "id": 1,
