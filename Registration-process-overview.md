@@ -82,6 +82,8 @@ curl \
 
 #### 3. Response webhook
 
+The VOTO survey must be configured to send webhooks to the registration service.
+
 #### 4. Create participant
 
 #### 5. Create registration call
