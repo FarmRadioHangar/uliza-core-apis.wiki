@@ -217,7 +217,9 @@ Create a test survey in VOTO; and under "Advanced Options";
 
 #### Survey-tree association
 
-Next, we need to associate the survey with a registration tree. This "link" is established through the `/voto_survey_registration_tree` Uliza API endpoint. See the [Registration process overview](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview) wiki page or the API documentation (http://0.0.0.0:xxxxx/api/docs/#voto_survey_registration_tree) for details. 
+Next, we need to associate the survey with a registration tree. This "link" is established through the `/voto_survey_registration_tree` Uliza API endpoint. See the [Registration process overview](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview) wiki page or the API documentation for details. 
+
+> **Uliza API documentation:** API documentation can be accessed by appending `/api/docs/` to the url of the Uliza API server; e.g., http://uliza.server.url/api/docs.
 
 For example, the following request associates survey 808 with tree 42. 
 
