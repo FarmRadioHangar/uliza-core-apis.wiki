@@ -46,7 +46,7 @@ Because of the `voto_survey_id` field uniqueness constraint, the data in this ta
 |----|----------------|--------------|
 | 1  | 512            | 42           |
 
-Assuming an entry does not already exist for this survey, the following API request can be used to create the association.
+Assuming an entry does not already exist for this survey, the following API request can be used to create this association.
 
 ```bash
 curl \
