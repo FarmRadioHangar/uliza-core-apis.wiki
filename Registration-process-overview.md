@@ -56,6 +56,8 @@ curl \
   http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
 ```
 
+##### Updating
+
 Since only one registration tree can be associated with any given survey, to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
 
 ```bash
