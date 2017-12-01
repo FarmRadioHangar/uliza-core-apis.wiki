@@ -10,7 +10,7 @@ For a registration call to be scheduled when a participant responds to a VOTO su
 | voto_survey_id | UNI |                |
 | voto_tree_id   |     |                |
 
-Use the following 
+Use the following command to query this relation:
 
 ```bash
 curl http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ 
@@ -21,6 +21,23 @@ If Python is installed, you can use the the [JSON Tool](https://docs.python.org/
 ```bash
 curl -s http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ | python -m json.tool
 ```
+
+```
+[
+    {
+        "id": 1,
+        "voto_survey_id": 115,
+        "voto_tree_id": 6
+    },
+    {
+        "id": 2,
+        "voto_survey_id": 612,
+        "voto_tree_id": 1142
+    }
+]
+```
+
+http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
 
 Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees. In the following example, we will consider the below tuple, which links the survey with id 512 to tree 42. 
 
