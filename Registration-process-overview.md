@@ -16,11 +16,7 @@ Use the following curl request to query this relation:
 curl http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ 
 ```
 
-If Python is installed, you can use the the [JSON Tool](https://docs.python.org/2/library/json.html) to pretty-print the output:
-
-```bash
-curl -s http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ | python -m json.tool
-```
+> **Tip:** If Python is installed, you can use the the [JSON Tool](https://docs.python.org/2/library/json.html) to pretty-print the output: `curl -s http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ | python -m json.tool`
 
 ```json
 [
