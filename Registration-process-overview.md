@@ -84,7 +84,7 @@ curl \
 
 #### 3. Response webhook
 
-A survey must be configured to send webhooks to the registration service. Open the survey in VOTO, and under "Advanced Options"; 
+In addition to the survey-tree association described under [Survey-Tree association](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#1-survey-tree-association), the VOTO survey must be configured to send webhooks to the registration API. Open the survey in VOTO, and under "Advanced Options"; 
 
 * Enter `http://{__REG_SERVICE__}/responses` in the webhook "Destination" field, and
 * Select **POST** in the "Method" drop-down.
