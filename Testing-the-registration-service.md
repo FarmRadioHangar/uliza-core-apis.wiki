@@ -208,7 +208,7 @@ This will open up a tunnel to port 3034 on localhost, inside the registration se
 
 ![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
-To create the webhook url, append `/responses` to the ngrok tunnel url, indicated by a red rectangle in the screenshot.
+To create the webhook url, append `/responses` to the ngrok tunnel url (indicated by a red rectangle in the screenshot).
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
