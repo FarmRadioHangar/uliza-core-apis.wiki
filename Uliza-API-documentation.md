@@ -1,3 +1,5 @@
-TODO
+## API docs
 
-http://13.81.253.165/api/docs
+The Uliza API documentation is automatically generated from the source code.
+
+## Browsable API
