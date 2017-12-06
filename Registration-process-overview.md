@@ -1,4 +1,4 @@
-> This technical overview is not end-user documentation. 
+This is a technical overview of the Uliza registration process. 
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/g3549.png)
 
