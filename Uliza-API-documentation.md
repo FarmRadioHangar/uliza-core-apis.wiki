@@ -9,3 +9,5 @@ The Uliza API documentation is automatically generated from the source code. It 
 ![API docs](https://github.com/FarmRadioHangar/uliza-core-apis/blob/master/docs/assets/apidocs.png)
 
 ## Browsable API
+
+![Browsable API](https://github.com/FarmRadioHangar/uliza-core-apis/blob/master/docs/assets/browsable_api.png)
