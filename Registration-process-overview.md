@@ -87,6 +87,19 @@ A survey must be configured to send webhooks to the registration service. Open t
 * Enter `http://{__REG_SERVICE__}/responses` in the webhook "Destination" field, and
 * Select **POST** in the "Method" drop-down.
 
+Alternatively, if the survey is created programmatically, this can given as the `webhook_url` and `webhook_method` parameters.
+
+```bash
+curl \
+  -X POST \
+  -F "api_key=xxxxxxxxxxxxxxxxxxxxxxxxxx" \
+  -F "survey_id=xx" \
+  -F "send_to_phones=xxxxxxxxxxxx" \
+  -F "webhook_url=http://{__ULIZA__}/responses" \
+  -F 'webhook_method=POST' \
+  https://go.votomobile.org/api/v1/outgoing_calls
+```
+
 #### 4. Create participant
 
 #### 5. Create registration call
