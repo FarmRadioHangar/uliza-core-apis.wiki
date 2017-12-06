@@ -1,3 +1,5 @@
+> This technical overview is not end-user documentation. 
+
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/g3549.png)
 
 #### 1. Survey-Tree association
