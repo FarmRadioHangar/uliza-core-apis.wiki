@@ -4,7 +4,7 @@ This is a technical overview of the Uliza registration process.
 
 #### 1. Survey-Tree association
 
-For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed from the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://{__ULIZA__}/api/docs/#voto_survey_registration_tree).
+For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed from the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://dev.uliza.fm/api/docs/#voto_survey_registration_tree).
 
 ##### Details
 
@@ -19,10 +19,10 @@ The registration system relates surveys to trees through the `uliza_voto_survey_
 Use the following curl request to query this relation:
 
 ```bash
-curl http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ 
+curl http://dev.ulia.fm/api/v1/voto_survey_registration_tree/ 
 ```
 
-> **Tip:** If Python is installed, you can use the the [JSON Tool](https://docs.python.org/2/library/json.html) to pretty-print the output: `curl -s http://{__ULIZA__}/api/v1/voto_survey_registration_tree/ | python -m json.tool`
+> **Tip:** If Python is installed, you can use the the [JSON Tool](https://docs.python.org/2/library/json.html) to pretty-print the output: `curl -s http://dev.uliza.fm/api/v1/voto_survey_registration_tree/ | python -m json.tool`
 
 ```json
 [
@@ -38,7 +38,7 @@ curl http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
     }
 ]
 ```
-Or open `http://{__ULIZA__}/api/v1/voto_survey_registration_tree/` in a web browser to access the browsable API.
+Or open `http://dev.uliza.fm/api/v1/voto_survey_registration_tree/` in a web browser to access the browsable API.
 
 ![Browsable API](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/151211307188304.png)
 
@@ -55,7 +55,7 @@ curl \
   -XPOST \
   -H 'Content-Type: application/json' \
   -d '{"voto_survey_id": 512, "voto_tree_id": 42}' \
-  http://{__ULIZA__}/api/v1/voto_survey_registration_tree/
+  http://dev.uliza.fm/api/v1/voto_survey_registration_tree/
 ```
 
 ##### Updating a survey
@@ -67,7 +67,7 @@ curl \
   -XPATCH \
   -H 'Content-Type: application/json' \
   -d '{"voto_tree_id": 700}' \
-  http://{__ULIZA__}/api/v1/voto_survey_registration_tree/512/
+  http://dev.uliza.fm/api/v1/voto_survey_registration_tree/512/
 ```
 
 If you use **PUT**, the `voto_tree_id` field must match the id of the resource you are updating. The following request is not valid and will yield an error.
@@ -77,7 +77,7 @@ curl \
   -XPUT \
   -H 'Content-Type: application/json' \
   -d '{"voto_survey_id": 1, "voto_tree_id": 700}' \
-  http://{__ULIZA__}/api/v1/voto_survey_registration_tree/512/
+  http://dev.uliza.fm/api/v1/voto_survey_registration_tree/512/
 ```
 
 #### 2. Survey response
@@ -97,7 +97,7 @@ curl \
   -F "api_key=xxxxxxxxxxxxxxxxxxxxxxxxxx" \
   -F "survey_id=xx" \
   -F "send_to_phones=xxxxxxxxxxxx" \
-  -F "webhook_url=http://{__ULIZA__}/responses" \
+  -F "webhook_url=http://dev.uliza.fm/responses" \
   -F 'webhook_method=POST' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
