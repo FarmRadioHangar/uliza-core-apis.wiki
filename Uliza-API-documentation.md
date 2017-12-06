@@ -10,4 +10,6 @@ The Uliza API documentation is automatically generated from the source code. It 
 
 ## Browsable API
 
+In addition to this documentation, the API provides human-friendly HTML output for each resource, which can be accessed from a web browser.
+
 ![Browsable API](https://github.com/FarmRadioHangar/uliza-core-apis/blob/master/docs/assets/browsable_api.png)
