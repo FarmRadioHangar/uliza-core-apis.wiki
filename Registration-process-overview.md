@@ -82,6 +82,8 @@ curl \
 
 #### 2. Survey response
 
+A respondent participates in a survey with an associated registration tree.
+
 #### 3. Response webhook
 
 In addition to the survey-tree association described under [Survey-Tree association](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#1-survey-tree-association), the VOTO survey must be configured to send webhooks to the registration API. Open the survey in VOTO, and under "Advanced Options"; 
@@ -104,7 +106,16 @@ curl \
 
 #### 4. Create participant
 
+If a participant with a phone number matching the VOTO subscriber from whom the response originates already exists in Uliza, one is first created. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
+
 #### 5. Create registration call
+
+The system determines if a registration call should be scheduled based on the following criteria:
+
+* Is the participant already registered?
+* Has the participant previously declined to be registered with the service?
+* Is a registration call already due for the participant?
+* Did a call to the participant take place recently?
 
 #### 6. Schedule call
 
