@@ -82,7 +82,7 @@ curl \
 
 #### 2. Survey response
 
-A respondent participates in a survey with an associated registration tree.
+The Uliza registration process commences from when a respondent participates in a survey with an associated registration tree.
 
 #### 3. Response webhook
 
@@ -106,7 +106,7 @@ curl \
 
 #### 4. Create participant
 
-If a participant with a phone number matching the VOTO subscriber from whom the response originates doesn't already exist in Uliza, one is first created. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
+If a participant with a phone number matching the subscriber from whom the response originates doesn't already exist in Uliza, one is first created. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
 
 #### 5. Create registration call
 
@@ -117,7 +117,11 @@ The system determines if a registration call should be scheduled based on the fo
 * Is a registration call already due for the participant?
 * Did a call to the participant take place recently?
 
+For a new call to be created in Uliza, the answer to all these questions must be negative.
+
 #### 6. Schedule call
+
+Next, if a call is created in step 5, an API request is made to scheduled the call with VOTO.
 
 #### 7. Call status updates
 
