@@ -4,7 +4,7 @@ This is a technical overview of the Uliza registration process.
 
 #### Prerequisites
 
-The following environment variables must be configured on the registration service's host system:
+The following [environment variables](https://www.networkworld.com/article/3215965/unix/all-you-need-to-know-about-unix-environment-variables.html) must be configured on the host system running the registration service:
 
 * `VOTO_API_KEY` must be a valid API key.
 * `VOTO_API_URL` must be set to `https://go.votomobile.org/api/v1`.
