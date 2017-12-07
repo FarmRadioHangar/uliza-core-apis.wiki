@@ -12,7 +12,7 @@ http://dev.uliza.fm/api/docs/
 
 ## Browsable API
 
-In addition to this documentation, the API provides human-friendly HTML output for each resource, which can be accessed from a web browser.
+In addition to this documentation, the API provides human-friendly HTML output for each resource, accessible from a web browser.
 
 http://dev.uliza.fm/api/v1/
 
