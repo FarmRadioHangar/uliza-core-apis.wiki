@@ -106,7 +106,7 @@ curl \
 
 #### 4. Create participant
 
-If a participant with a phone number matching the VOTO subscriber from whom the response originates already exists in Uliza, one is first created. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
+If a participant with a phone number matching the VOTO subscriber from whom the response originates doesn't already exist in Uliza, one is first created. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
 
 #### 5. Create registration call
 
