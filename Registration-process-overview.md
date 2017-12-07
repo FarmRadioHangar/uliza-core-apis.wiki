@@ -127,7 +127,7 @@ Next, if a call is created in step 5, an API request is made to scheduled the ca
 
 #### 7. Call status updates
 
-Webhooks are not fired for trees, so instead the system must listen for status updates for the call itself. The Uliza API endpoint responsible for this is passed along with the request to schedule the call, and therefore doesn't have to be configured from VOTO.
+Webhooks are not available for trees, so instead the system must listen for status updates for the call itself. The Uliza API endpoint responsible for this is passed along with the request to schedule the call, and therefore doesn't have to be configured from VOTO.
 
 #### 8. Register participant
 
