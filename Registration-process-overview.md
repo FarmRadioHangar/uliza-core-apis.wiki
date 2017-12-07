@@ -2,6 +2,8 @@ This is a technical overview of the Uliza registration process.
 
 ![](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/g3549.png)
 
+#### Prerequisites
+
 #### 1. Survey-Tree association
 
 For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed from the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://dev.uliza.fm/api/docs/#voto_survey_registration_tree).
