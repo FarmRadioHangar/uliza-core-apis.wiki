@@ -17,7 +17,7 @@ The following optional variables can also be defined to override the default set
 
 #### 1. Survey-Tree association
 
-For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed from the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://dev.uliza.fm/api/docs/#voto_survey_registration_tree).
+For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. The relation that defines this correspondence is managed from the `voto_survey_registration_tree` API endpoint, described in the [relevant section of the Uliza API documentation](http://dev.uliza.fm/api/docs/#voto_survey_registration_tree).
 
 ##### Details
 
