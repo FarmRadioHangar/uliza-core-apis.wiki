@@ -131,4 +131,4 @@ Webhooks are not available for trees, so instead the system must listen for stat
 
 #### 8. Register participant
 
-Call status updates are sent with a delivery status code throughout the call lifecycle, as documented [here](https://go.votomobile.org/apidoc/delivery_logs.html#delivery-status-codes). 
+Throughout the call lifecycle, status updates are sent to the Uliza `call_status_updates` API endpoint. These messages contain a delivery status code (documented [here](https://go.votomobile.org/apidoc/delivery_logs.html#delivery-status-codes)). The system will wait for a notification that the subscriber has hung up, and subsequently 
