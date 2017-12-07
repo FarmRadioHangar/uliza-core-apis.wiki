@@ -7,7 +7,7 @@ This is a technical overview of the Uliza registration process.
 The following environment variables must be configured on the registration service's host system:
 
 * `VOTO_API_KEY` must be a valid API key.
-* `VOTO_API_URL` must point to the VOTO API root url (e.g., `https://go.votomobile.org/api/v1`).
+* `VOTO_API_URL` must be set to `https://go.votomobile.org/api/v1`.
 * `ULIZA_API_URL` must point to the Uliza API root url (e.g., `http://dev.uliza.fm/api/v1`).
 
 #### 1. Survey-Tree association
