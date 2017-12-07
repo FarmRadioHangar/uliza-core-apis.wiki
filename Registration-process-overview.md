@@ -16,7 +16,7 @@ Internally, the registration system relates surveys to trees through the `uliza_
 | voto_survey_id | UNI |                |
 | voto_tree_id   |     |                |
 
-Use the following curl request to query this relation:
+We can use the following curl request to query this relation:
 
 ```bash
 curl http://dev.ulia.fm/api/v1/voto_survey_registration_tree/ 
@@ -42,7 +42,7 @@ Or open `http://dev.uliza.fm/api/v1/voto_survey_registration_tree/` in a web bro
 
 ![Browsable API](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/151211307188304.png)
 
-Because of the `voto_survey_id` field uniqueness constraint, the data in this table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees. In the following example, we will consider the below tuple, which links the survey with `id` 512 to tree 42. 
+Because of the `voto_survey_id` field uniqueness constraint, the data in the `uliza_voto_survey_registration_tree` table forms a [partial function](https://en.wikipedia.org/wiki/Partial_function), mapping surveys to trees. In the following example, we will consider the below tuple, which links the survey with `id` 512 to tree 42. 
 
 | id | voto_survey_id | voto_tree_id |
 |----|----------------|--------------|
