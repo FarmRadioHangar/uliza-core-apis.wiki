@@ -10,6 +10,11 @@ The following [environment variables](https://www.networkworld.com/article/32159
 * `VOTO_API_URL` must be set to `https://go.votomobile.org/api/v1`.
 * `ULIZA_API_URL` must point to the Uliza API root url (e.g., `http://dev.uliza.fm/api/v1`).
 
+The following optional variables can also be defined to override the default settings:
+
+* `CALL_SCHEDULE_OFFSET`: Time to wait (in seconds) before scheduling a registration call (default: 600)
+* `MIN_RESCHEDULE_DELAY`: Minimum time (in seconds) that must elapse between registration calls (default: 172800)
+
 #### 1. Survey-Tree association
 
 For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must first be associated with the registration tree in the Uliza system. This relation is managed from the `voto_survey_registration_tree` API endpoint, described in the [relevant portion of the Uliza API documentation](http://dev.uliza.fm/api/docs/#voto_survey_registration_tree).
