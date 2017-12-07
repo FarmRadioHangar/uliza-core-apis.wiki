@@ -1,4 +1,4 @@
-To be consistent with Django's url normalization rules, the Uliza API requires a trailing slash at the end of all urls.
+As a consequence of Django's url normalization rules, the Uliza API requires a trailing slash at the end of all urls.
 
 #### Correct
 
@@ -11,3 +11,4 @@ http://dev.uliza.fm/api/v1/participants/1/
 ```
 http://dev.uliza.fm/api/v1/participants/1
 ```
+
