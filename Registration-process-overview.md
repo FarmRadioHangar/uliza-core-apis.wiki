@@ -108,7 +108,7 @@ curl \
 
 #### 4. Create participant
 
-If a participant with a phone number matching the subscriber from whom the response originates doesn't already exist in Uliza, one is first created. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
+If a participant with a phone number matching the subscriber from whom the response originates doesn't already exist in Uliza, one is first created. New participants will have their registaration status set to `'NOT_REGISTERED'`. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
 
 #### 5. Create registration call
 
@@ -131,4 +131,7 @@ Webhooks are not available for trees, so instead the system must listen for stat
 
 #### 8. Register participant
 
-Throughout the call lifecycle, status updates are sent to the Uliza `call_status_updates` API endpoint. These messages contain a delivery status code (documented [here](https://go.votomobile.org/apidoc/delivery_logs.html#delivery-status-codes)). The system will wait for a notification that the subscriber has hung up, and subsequently 
+Throughout the call lifecycle, status updates are sent to the Uliza `call_status_updates` API endpoint. These messages contain a delivery status code (documented [here](https://go.votomobile.org/apidoc/delivery_logs.html#delivery-status-codes)). The system will wait for a notification that the subscriber hung up the call (status code 6), and subsequently 
+
+* Update the participant with the attributes captured during the registration call; and
+* Set the participant's registration status to `'REGISTERED'`.
