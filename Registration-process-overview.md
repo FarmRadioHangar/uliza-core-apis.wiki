@@ -8,7 +8,7 @@ For a registration call to be scheduled when a participant responds to a VOTO su
 
 ##### Details
 
-The registration system relates surveys to trees through the `uliza_voto_survey_registration_tree` database table.
+Internally, the registration system relates surveys to trees through the `uliza_voto_survey_registration_tree` database table.
 
 | Field          | Key | Extra          |
 |----------------|-----|----------------|
