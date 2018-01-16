@@ -130,7 +130,7 @@ The system determines if a registration call should be scheduled based on the fo
 * Is a registration call already due for the participant?
 * Did a call to the participant take place *recently* (see below for exact meaning)?
 
-For a new call to be created in Uliza, the answer to all these questions must be negative. The time required between registration calls is determined by the `MIN_RESCHEDULE_DELAY` environment variable. This value is given in seconds. If this variable is not set, a default value of 172800 (48 hours) will be used.
+For a new call to be created in Uliza, the answer to all these questions must be negative. The time required between registration calls is determined by the `MIN_RESCHEDULE_DELAY` environment variable. This value is given in seconds. If this variable is not set, a default value of 172800 seconds (i.e., 48 hours) will be used.
 
 #### 6. Schedule call
 
