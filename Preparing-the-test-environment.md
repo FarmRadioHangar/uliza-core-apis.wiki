@@ -1,4 +1,4 @@
-This page explains the individual commands in the [containers.sh](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh) (mega-)script. This script can be used to set up a Docker-based environment for testing the registration service&mdash;part of the new service-based Uliza architecture. See [Testing the registration service](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service) for a step-by-step explanation of how to run the tests. 
+This page explains the individual commands in the [containers.sh](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh) (mega-)script. This script can be used to set up a Docker-based environment for testing the registration service&mdash;part of the new service-based Uliza architecture. See [Testing the registration service](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service) for a step-by-step explanation of how to run these tests. 
 
 #### Discard containers left over from previous tests
 
