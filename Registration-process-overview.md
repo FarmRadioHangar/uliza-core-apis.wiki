@@ -142,7 +142,7 @@ Webhooks are not available for trees in VOTO, so instead the middleware must lis
 
 #### 8. Register participant
 
-Throughout the call lifecycle, status updates are sent to the Uliza `call_status_updates` API endpoint. These messages contain a delivery status code (documented [here](https://go.votomobile.org/apidoc/delivery_logs.html#delivery-status-codes)). The system will wait for a notification that the subscriber hung up the call (status code 6), and subsequently 
+Throughout the call lifecycle, status updates are sent to the `call_status_updates` endpoint, exposed by the registration service. These messages contain a delivery status code (documented [here](https://go.votomobile.org/apidoc/delivery_logs.html#delivery-status-codes)). The system will wait for a notification that the subscriber hung up the call (status code 6), and subsequently 
 
 * Update the participant with the attributes captured during the registration call; and
 * Set the participant's registration status to `'REGISTERED'`.
