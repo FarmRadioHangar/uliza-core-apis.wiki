@@ -65,7 +65,7 @@ docker build services/tests/voto-mock-api -t farmradio/voto_mock_api
 docker build django-api -t farmradio/uliza_api
 ```
 
-> Building the images will take some time. :coffee: Please be patient. 
+Building the images will take some time. :coffee: Please be patient. 
 
 ### Test environment orchestration 
 
