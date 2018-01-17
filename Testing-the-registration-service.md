@@ -55,9 +55,9 @@ In addition to the MySQL database, which is readily available from Docker Hub, t
 | 2. | Mock VOTO API (used in the automated tests)  | farmradio/voto_mock_api        | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/voto-mock-api/Dockerfile) |
 | 3. | Uliza API server                             | farmradio/uliza_api            | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/django-api/Dockerfile) |
 
-To build these, move to the project base directory, i.e., `cd {PROJECT_BASE_DIRECTORY}/` and then run the following commands:
-
 > Replace {PROJECT_BASE_DIRECTORY} with the location to which you cloned the repository. 
+
+To build these, move to the project base directory, i.e., `cd {PROJECT_BASE_DIRECTORY}/` and then run the following commands:
 
 ```
 docker build services/registration-middleware -t farmradio/registration_service
