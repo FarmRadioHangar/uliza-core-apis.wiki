@@ -45,6 +45,8 @@ Make a note of the location of the cloned repo. In the remainder of this page, w
 
 ### :wrench: Building the test images
 
+**Note:** A great deal of network traffic is involved in this step. 
+
 In addition to the MySQL database, which is readily available from Docker Hub, three custom images are required:
 
 |    | Description                                  | Repository |                                |
@@ -53,9 +55,9 @@ In addition to the MySQL database, which is readily available from Docker Hub, t
 | 2. | Mock VOTO API (used in the automated tests)  | farmradio/voto_mock_api        | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/voto-mock-api/Dockerfile) |
 | 3. | Uliza API server                             | farmradio/uliza_api            | [Dockerfile](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/django-api/Dockerfile) |
 
-To build these, move to the project base directory, i.e., `cd {PROJECT_BASE_DIRECTORY}/` and run the following commands:
+To build these, move to the project base directory, i.e., `cd {PROJECT_BASE_DIRECTORY}/` and then run the following commands:
 
-**Note:** A great deal of network traffic is involved in this step. 
+> Replace {PROJECT_BASE_DIRECTORY} with the location to which you cloned the repository. 
 
 ```
 docker build services/registration-middleware -t farmradio/registration_service
