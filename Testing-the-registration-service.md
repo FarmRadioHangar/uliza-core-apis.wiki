@@ -77,14 +77,13 @@ Now that we have the necessary images, make sure you are in `services/tests/regi
 cd {PROJECT_BASE_DIRECTORY}/services/tests/registration-middleware/
 ```
 
-Then, to create the Docker containers, either 
-
-* follow the steps outlined in [Preparing the test environment](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Preparing-the-test-environment),
-* or, after verifying [the script's contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh), **simply run the below command**:
+Then, to create the Docker containers, verify [the script's contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh), and **run the below command**:
 
 ```bash
 source <(curl -s https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh)
 ```
+
+> If you are having trouble running this script, or want to change its behavior, have a look at [Preparing the test environment](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Preparing-the-test-environment).
 
 When prompted, confirm overwriting the `.env` file with the new port assignments. Inspect the contents of this file using the command `cat .env`. :cat2: 
 
