@@ -9,7 +9,7 @@ The steps detailed in this document assume a GNU/Linux or Unix-like environment,
 
 We'll need [Docker](https://www.docker.com/community-edition), [Node](https://nodejs.org), [npm](https://www.npmjs.com/get-npm), and (at least) [curl](https://curl.haxx.se/), [git](https://git-scm.com/) and the [mysqladmin](https://dev.mysql.com/doc/refman/en/mysqladmin.html) command line tool. A full MySQL server installation is *not* required. **A reliable and reasonably fast Internet connection is strongly recommended for building the Docker images.**
 
-On Ubuntu and other Debian-like systems:
+On Ubuntu and other Debian-based systems:
 
 ```
 sudo apt-get install curl git mysql-client
