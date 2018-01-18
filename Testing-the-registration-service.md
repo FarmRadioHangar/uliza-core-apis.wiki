@@ -209,12 +209,14 @@ This will open up a tunnel to port 3034 on localhost, inside the registration se
 
 ![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
-To create the webhook url, append `/responses` to the ngrok tunnel url (indicated by a red rectangle in the screenshot).
+We need to associate the survey with a registration tree. For this example we will use a tree with VOTO id 1145. To create the webhook url, append `/responses?tree_id=1145` to the ngrok tunnel url (indicated by a red rectangle in the screenshot).
 
 Create a test survey in VOTO; and under "Advanced Options"; 
 
-* Enter this url (`http://xxxxxxxx.ngrok.io/responses`, where "xxxxxxxx" is the subdomain of your ngrok tunnel) in the webhook "Destination" field, and 
+* Enter this url (`http://xxxxxxxx.ngrok.io/responses?tree_id=1145`, where "xxxxxxxx" is the subdomain of your ngrok tunnel) in the webhook "Destination" field, and 
 * Select **POST** in the "Method" drop-down.
+
+<!--
 
 #### Survey-tree association
 
@@ -244,6 +246,8 @@ curl \
 ```
 
 > **Note:** At most one registration tree can be associated with any given survey. That is, the relation constitutes a [partial function](https://en.wikipedia.org/wiki/Partial_function) between surveys and trees. Therefore, if you want to associate a tree with a survey which is already linked to another tree, you must use **PUT** or **PATCH** instead of **POST**.
+
+-->
 
 #### Tailing log output
 
