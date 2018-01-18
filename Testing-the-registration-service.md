@@ -167,7 +167,7 @@ No actual calls are scheduled during these tests. Once verified that the automat
 
 ### :telephone_receiver: Interactive tests
 
-For the live tests, we will run the `containers.sh` script again, this time passing a `live` parameter, which instructs the script to point the registration middleware to VOTO's API instead of the mock API server used in the Mocha tests. Again, check [the script's contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh) and run the following command:
+For the live tests, we will run the `containers.sh` script again, this time passing a `live` parameter, which instructs the script to point the registration middleware to VOTO's API instead of the mock API server (used by the Mocha tests). Again, check [the script's contents](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/services/tests/registration-middleware/utils/containers.sh) and run the following command:
 
 ```bash
 read -p "Enter your VOTO API key: " VOTO_KEY && \
