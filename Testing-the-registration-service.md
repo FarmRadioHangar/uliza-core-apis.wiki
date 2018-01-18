@@ -280,10 +280,12 @@ curl \
 
 ```bash
 read -p 'Ngrok tunnel subdomain: ' NGROK_SUBDOMAIN && \
+read -p 'VOTO tree id: ' VOTO_TREE_ID && \
+...
 curl \
   -X POST \
   ...
-  -F "webhook_url=http://$NGROK_SUBDOMAIN.ngrok.io/responses" \
+  -F "webhook_url=http://$NGROK_SUBDOMAIN.ngrok.io/responses?tree_id=$VOTO_TREE_ID" \
   -F 'webhook_method=POST' \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
