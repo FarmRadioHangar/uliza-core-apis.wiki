@@ -213,7 +213,7 @@ We need to create a test survey in VOTO, and associate this survey with a regist
 
 When creating the survey in VOTO, under "Advanced Options"; 
 
-* Create an url in the format `http://<tunnel>.ngrok.io/responses?tree_id=<tree_id>`, where `<tunnel>` is the subdomain of your ngrok tunnel and `<tree_id>` is the id of the selected VOTO tree;
+* Create an url in the format `http://<tunnel>.ngrok.io/responses?tree_id=<tree_id>`, where `<tunnel>` is the subdomain of your ngrok tunnel (indicated by a red rectangle in the screenshot) and `<tree_id>` is the id of the selected VOTO tree;
 * Enter this url in the webhook "Destination" field; and 
 * Select **POST** in the "Method" drop-down.
 
