@@ -209,7 +209,7 @@ This will open up a tunnel to port 3034 on localhost, inside the registration se
 
 ![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
-We need to create a test survey in VOTO, and associate this survey with a registration tree.
+Next we need to create a test survey in VOTO, and associate this survey with a registration tree.
 
 When creating the survey in VOTO, under "Advanced Options"; 
 
