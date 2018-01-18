@@ -209,11 +209,11 @@ This will open up a tunnel to port 3034 on localhost, inside the registration se
 
 ![Ngrok](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/ngrok.gif)
 
-We need to associate the survey with a registration tree. For this example we will use a tree with VOTO id 1145. To create the webhook url, append `/responses?tree_id=1145` to the ngrok tunnel url (indicated by a red rectangle in the screenshot).
+We need to create a test survey in VOTO, and associate the survey with a registration tree. For this example we will use a tree with id 1145. To create the webhook url, append `/responses?tree_id=<tree_id>` to the ngrok tunnel url (indicated by a red rectangle in the screenshot), where `<tree_id> is the id of the selected tree. 
 
-Create a test survey in VOTO; and under "Advanced Options"; 
+Next, under "Advanced Options"; 
 
-* Enter this url (`http://xxxxxxxx.ngrok.io/responses?tree_id=1145`, where "xxxxxxxx" is the subdomain of your ngrok tunnel) in the webhook "Destination" field, and 
+* Enter this url (`http://xxxxxxxx.ngrok.io/responses?tree_id=<tree_id>`, where "xxxxxxxx" is the subdomain of your ngrok tunnel and `<tree_id>` is the selected VOTO tree id) in the webhook "Destination" field, and 
 * Select **POST** in the "Method" drop-down.
 
 <!--
