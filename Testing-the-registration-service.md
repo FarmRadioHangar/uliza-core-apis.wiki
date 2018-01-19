@@ -3,7 +3,7 @@ This document describes, in depth, the steps required to set up and manage a Doc
 * **[Automated](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#running_man-running-the-automated-tests)**: Integration tests using the [Mocha](https://mochajs.org/) test framework (Node.js), and 
 * **[Interactive](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Testing-the-registration-service#telephone_receiver-interactive-tests)**: These are "live" tests involving actual calls and user participation.
 
-The steps detailed in this document assume a GNU/Linux or Unix-like environment, and have been successfully completed on Ubuntu 16.04. Results on other systems may vary.
+These instructions assume a GNU/Linux or Unix-like environment, and have been successfully completed on Ubuntu 16.04. Results on other systems may vary.
 
 ### Prerequisites
 
