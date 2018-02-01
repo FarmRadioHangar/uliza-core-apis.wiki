@@ -28,9 +28,15 @@ The Uliza registration process commences from when a respondent participates in 
 
 #### 3. Response webhook
 
-In addition to the survey-tree association described under [Survey-Tree association](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#1-survey-tree-association), the VOTO survey must be configured to send webhooks to the registration API. Open the survey in VOTO, and under "Advanced Options"; 
+A VOTO survey must be configured to send webhooks to the registration service. 
 
-* Enter `http://{__REG_SERVICE__}/responses` in the webhook "Destination" field, and
+```
+http://{__REG_SERVICE__}/responses?tree_id=<tree_id>
+```
+
+Open the survey in VOTO, and under "Advanced Options":
+
+* Enter this url in the webhook "Destination" field, and
 * Select **POST** in the "Method" drop-down.
 
 Alternatively, if the survey is created programmatically, this can given as the `webhook_url` and `webhook_method` parameters.
