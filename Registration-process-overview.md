@@ -56,7 +56,7 @@ curl \
 
 #### 4. Create participant
 
-If a participant with a phone number matching the subscriber from whom the response originates doesn't already exist in Uliza, one is created. New participants will have their registaration status set to `'NOT_REGISTERED'`. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
+If a participant with a phone number matching the subscriber from whom the response originates doesn't already exist in Uliza, one is created. New participants will have their registration status set to `'NOT_REGISTERED'`. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
 
 #### 5. Create registration call
 
