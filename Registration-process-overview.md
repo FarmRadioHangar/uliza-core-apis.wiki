@@ -19,7 +19,7 @@ The following optional variables can also be defined to override the default set
 
 For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must be associated with the registration tree in the Uliza system. There are currently two ways to achieve this:
 
-1. **Recommended option:** Provide a `tree_id` query parameter in the webhook url when configuring the survey from VOTO. This is explained below under [Response webhook](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#3-response-webhook).
+1. **Recommended option:** Provide a `tree_id` query parameter in the webhook url when configuring the survey from VOTO. This is explained under [Response webhook](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#3-response-webhook).
 2. Follow the instructions on [Registration: Survey‐Tree association](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration:-Survey%E2%80%90Tree-association) to permanently associate a VOTO survey with a registration tree in the Uliza system.
 
 #### 2. Survey response
