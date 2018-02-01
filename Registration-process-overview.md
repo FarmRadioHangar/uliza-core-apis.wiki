@@ -83,3 +83,4 @@ Throughout the call lifecycle, status updates are sent to the `call_status_updat
 
 * Update the participant with the attributes captured during the registration call; and
 * Set the participant's registration status to `'REGISTERED'`.
+* Retrieve the tree response log from VOTO and store this as a JSON blob with the registration call in Uliza.
