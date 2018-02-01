@@ -10,7 +10,7 @@ The following [environment variables](https://www.networkworld.com/article/32159
 * `VOTO_API_URL` must be set to `https://go.votomobile.org/api/v1`.
 * `ULIZA_API_URL` must point to the Uliza API root URL (e.g., `http://dev.uliza.fm/api/v1`).
 
-The following optional variables can also be defined to override the default settings:
+These optional variables can also be defined to override the default settings:
 
 * `CALL_SCHEDULE_OFFSET`: Time to wait (in seconds) before scheduling a registration call (default: 600)
 * `MIN_RESCHEDULE_DELAY`: Minimum time (in seconds) that must elapse between registration calls (default: 172800)
