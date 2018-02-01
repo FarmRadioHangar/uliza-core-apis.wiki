@@ -124,7 +124,7 @@ mysql:5.7                        ulizatestsdb           0.0.0.0:32768->3306/tcp
 
 #### Browsable API
 
-The following command will generate an url pointing to the API endpoint for the Uliza Participants resource.
+The following command will generate an URL pointing to the API endpoint for the Uliza Participants resource.
 
 ```bash
 echo -e "http://$(docker ps \
@@ -138,7 +138,7 @@ It should look something like the following (where `xxxxx` is the port assigned 
 http://0.0.0.0:xxxxx/api/v1/participants/
 ```
 
-Open this url in a web browser. This should give you the browsable API user interface:
+Open this URL in a web browser. This should give you the browsable API user interface:
 
 ![Django browsable API](https://raw.githubusercontent.com/FarmRadioHangar/uliza-core-apis/master/docs/assets/browsable_api.png)
 
@@ -213,8 +213,8 @@ Next we need to create a test survey in VOTO, and associate this survey with a r
 
 When creating the survey in VOTO, under "Advanced Options"; 
 
-* Create an url in the format `http://<tunnel>.ngrok.io/responses?tree_id=<tree_id>`, where `<tunnel>` is the subdomain of your ngrok tunnel (indicated by a red rectangle in the screenshot) and `<tree_id>` is the id of the selected VOTO tree;
-* Enter this url in the webhook "Destination" field; and 
+* Create an URL in the format `http://<tunnel>.ngrok.io/responses?tree_id=<tree_id>`, where `<tunnel>` is the subdomain of your ngrok tunnel (indicated by a red rectangle in the screenshot) and `<tree_id>` is the id of the selected VOTO tree;
+* Enter this URL in the webhook "Destination" field; and 
 * Select **POST** in the "Method" drop-down.
 
 <!--
@@ -223,7 +223,7 @@ When creating the survey in VOTO, under "Advanced Options";
 
 Next, we need to associate the survey with a registration tree. This "link" is established through the `/voto_survey_registration_tree` Uliza API endpoint. See the [Registration process overview](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview) wiki page or the API documentation for details. 
 
-> **Uliza API documentation:** API documentation can be accessed by appending `/api/docs/` to the url of the Uliza API server; e.g., ht<span>tp://</span>dev.uliza.fm/api/docs/.
+> **Uliza API documentation:** API documentation can be accessed by appending `/api/docs/` to the URL of the Uliza API server; e.g., ht<span>tp://</span>dev.uliza.fm/api/docs/.
 
 For example, the following request associates survey 808 with tree 42. 
 
@@ -276,7 +276,7 @@ curl \
   https://go.votomobile.org/api/v1/outgoing_calls
 ```
 
-> **Tip:** Instead of specifying the webhook url from the VOTO web admin interface, these values can also be given as parameters in the request to schedule the survey. In this case, add two field-value pairs to the previous command; `webhook_url` and `webhook_method`:
+> **Tip:** Instead of specifying the webhook URL from the VOTO web admin interface, these values can also be given as parameters in the request to schedule the survey. In this case, add two field-value pairs to the previous command; `webhook_url` and `webhook_method`:
 
 ```bash
 ...
