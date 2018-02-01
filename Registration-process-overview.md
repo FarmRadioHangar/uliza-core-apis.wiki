@@ -8,7 +8,7 @@ The following [environment variables](https://www.networkworld.com/article/32159
 
 * `VOTO_API_KEY` must be a valid API key.
 * `VOTO_API_URL` must be set to `https://go.votomobile.org/api/v1`.
-* `ULIZA_API_URL` must point to the Uliza API root url (e.g., `http://dev.uliza.fm/api/v1`).
+* `ULIZA_API_URL` must point to the Uliza API root URL (e.g., `http://dev.uliza.fm/api/v1`).
 
 The following optional variables can also be defined to override the default settings:
 
@@ -19,7 +19,7 @@ The following optional variables can also be defined to override the default set
 
 For a registration call to be scheduled when a participant responds to a VOTO survey question, the survey must be associated with the registration tree in the Uliza system. There are currently two ways to achieve this:
 
-- **Recommended option:** Append a `tree_id` query parameter to the webhook url when configuring the survey from VOTO. This is explained under [Response webhook](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#3-response-webhook).
+- **Recommended option:** Append a `tree_id` query parameter to the webhook URL when configuring the survey from VOTO. This is explained under [Response webhook](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#3-response-webhook).
 - Follow the instructions on [Registration: Survey‐Tree association](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration:-Survey%E2%80%90Tree-association) to permanently associate a VOTO survey with a registration tree in the Uliza system.
 
 #### 2. Survey response
@@ -28,7 +28,7 @@ The Uliza registration process commences from when a respondent participates in 
 
 #### 3. Response webhook
 
-A VOTO survey must be configured to send webhooks to the registration service. First construct an url in the following format:
+A VOTO survey must be configured to send webhooks to the registration service. First construct an URL in the following format:
 
 ```
 http://{__REG_SERVICE__}/responses?tree_id=<tree_id>
@@ -38,7 +38,7 @@ Substitute the actual VOTO tree id for `<tree_id>`. Note that this parameter is 
 
 Open the survey in VOTO, and under "Advanced Options":
 
-* Enter this url in the webhook "Destination" field, and
+* Enter the created URL in the webhook "Destination" field, and
 * Select **POST** in the "Method" drop-down.
 
 Alternatively, if the survey is created programmatically, this can given as the `webhook_url` and `webhook_method` parameters.
