@@ -24,7 +24,7 @@ For a registration call to be scheduled when a participant responds to a VOTO su
 
 #### 2. Survey response
 
-The Uliza registration process is triggered by an incoming response for a survey with an associated registration tree.
+The Uliza registration process is triggered by a VOTO survey response.
 
 #### 3. Response webhook
 
