@@ -41,7 +41,7 @@ Open the survey in VOTO, and under "Advanced Options":
 * Enter the created URL in the webhook "Destination" field, and
 * Select **POST** in the "Method" drop-down.
 
-Alternatively, if the survey is created programmatically, this can given as the `webhook_url` and `webhook_method` parameters.
+Alternatively, if the survey is scheduled programmatically, this can given as the `webhook_url` and `webhook_method` parameters.
 
 ```bash
 curl \
