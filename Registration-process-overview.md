@@ -34,7 +34,7 @@ A VOTO survey must be configured to send webhooks to the registration service. F
 http://{__REG_SERVICE__}/responses?tree_id=<tree_id>
 ```
 
-Substitute the actual VOTO tree id for `<tree_id>`. Note that this parameter is not required if you have previously associated the survey with a registration tree, following the steps described under [Response webhook](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#3-response-webhook).
+Substitute the actual VOTO tree id for `<tree_id>`. (This parameter is not required if you have previously associated the survey with a registration tree, following the steps described under [Response webhook](https://github.com/FarmRadioHangar/uliza-core-apis/wiki/Registration-process-overview#3-response-webhook).)
 
 Open the survey in VOTO, and under "Advanced Options":
 
