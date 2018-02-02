@@ -71,7 +71,7 @@ For a new call to be created in Uliza, the answer to all these questions must be
 
 #### 6. Schedule call
 
-Next, if a call is created in step 5, an API request is made to scheduled the call with VOTO.
+Next, if a call is created in step 5, a VOTO API request is made to schedule the call.
 
 #### 7. Call status updates
 
