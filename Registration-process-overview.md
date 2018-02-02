@@ -63,7 +63,7 @@ If a participant with a phone number matching the subscriber from whom the respo
 The system determines if a registration call should be scheduled based on the following criteria:
 
 * Is the participant already registered?
-* Has the participant previously declined to be registered with the service?
+* Has the participant previously declined to register with the service?
 * Is a registration call already due for the participant?
 * Did a call to the participant take place *recently* (see below for exact meaning)?
 
