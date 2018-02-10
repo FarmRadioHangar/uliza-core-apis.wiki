@@ -56,7 +56,7 @@ curl \
 
 #### 4. Create participant
 
-When VOTO receives a response, a webhook is sent to the registration middleware. If a participant matching the subscriber from whom the response originates doesn't already exist in Uliza, one is first created. (A participant is identified based on their phone number) New participants will have their registration status set to `'NOT_REGISTERED'`. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
+When VOTO receives a response, a webhook is sent to the registration middleware. If a participant matching the subscriber from whom the response originates doesn't already exist in Uliza, one is first created. (A participant is identified by their phone number) New participants will have their registration status set to `'NOT_REGISTERED'`. A `voto_webhook_log` entry is created in the database for all incoming webhooks (independent of the result of processing the request).
 
 #### 5. Create registration call
 
